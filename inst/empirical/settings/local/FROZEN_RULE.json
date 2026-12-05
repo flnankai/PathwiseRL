@@ -1,0 +1,38 @@
+{
+  "spec": "m1_b3_a4",
+  "minutes": 1,
+  "block_days": 3,
+  "floor": 4.0,
+  "radius": 1.4,
+  "budgets": [
+    40,
+    60,
+    80
+  ],
+  "development_year": 2017,
+  "evaluation_years": [
+    2018,
+    2019,
+    2020
+  ],
+  "choice": "Exploratory 2017 comparison: broad short-witness replication over several assets and budgets; prioritize confirmed root-failure subset as additional evidence. The larger radius reduced unstable discoveries while preserving multiple confirmed local exposures.",
+  "development_selected": {
+    "unique_short_targets": 55,
+    "confirmed": 34,
+    "root_weak_targets": 25,
+    "root_weak_confirmed": 13,
+    "confirmed_cases": 20,
+    "confirmed_assets": 3
+  },
+  "final_B_family": "Union of every A-locked <=6day target over allthreebudgets, deduplicated withinassetmonth",
+  "numerical_tolerance": 1e-09,
+  "alpha_A": 0.01,
+  "alpha_B_beta": 0.025,
+  "alpha_B_precision": 0.025,
+  "draws_A": 999,
+  "draws_CV": 499,
+  "draws_B": 1999,
+  "B_inflation": 1.15,
+  "historical_evaluation_not_new_untouched_data": true,
+  "freeze_stage": "Before fitting2018-2020 for this new study"
+}

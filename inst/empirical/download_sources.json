@@ -1,0 +1,515 @@
+{
+  "source_pages": {
+    "factors": "https://www.sakethaleti.com/data",
+    "stocks": "https://www.kaggle.com/datasets/manognap2505/equiml/versions/5"
+  },
+  "stock_archive": {
+    "url": "https://api.kaggle.com/v1/datasets/download/manognap2505/equiml?datasetVersionNumber=5",
+    "bytes": 111492383,
+    "sha256": "a9ceafe5d2f426c297dd6b9c059dfc5dc87f01d312f72e9f9d66f4ba4d6673a3",
+    "files": [
+      {
+        "path": "raw/NVDA_1min.csv",
+        "member": "train/NVDA_1min.csv",
+        "bytes": 101530101,
+        "sha256": "d0fe747a3b827f8638ec833c24e169860db7737fa5c0683a465741a8b45c15ca"
+      },
+      {
+        "path": "raw/AMZN_1min.csv",
+        "member": "train/AMZN_1min.csv",
+        "bytes": 90118677,
+        "sha256": "850a79abd143e8edd4a689ec2e7bff7ab21fae959981a85d305edfff5fc2e0b8"
+      },
+      {
+        "path": "raw/GOOGL_1min.csv",
+        "member": "train/GOOGL_1min.csv",
+        "bytes": 85486322,
+        "sha256": "39d61dabdc374d6c5c870caf08866b9281b749496f1941ea0d1fdd48dd21386c"
+      },
+      {
+        "path": "raw/MSFT_1min.csv",
+        "member": "train/MSFT_1min.csv",
+        "bytes": 101606207,
+        "sha256": "c42e34ea7fb0baa2c5919e0f01dfa1a21b8b7117fb05d282b0f5233f552fc139"
+      },
+      {
+        "path": "raw/META_1min.csv",
+        "member": "train/META_1min.csv",
+        "bytes": 106671545,
+        "sha256": "174d3249ad88cdba2fe1db2c24554555fd0778bf95ec104fbfc55be5e129195e"
+      }
+    ]
+  },
+  "factor_files": [
+    {
+      "path": "raw/factor_returns_1min-2015-2020/201510.parquet",
+      "url": "https://drive.usercontent.google.com/download?id=1nVHVeCgIwCvB-HuuFegXySWF24k6Ywpw&export=download&confirm=t",
+      "bytes": 23023542,
+      "sha256": "f5609e92c3ec43add99ac2ab421dfd92c0fbf15ed489b4369dc38a1085f2cd78"
+    },
+    {
+      "path": "raw/factor_returns_1min-2015-2020/201511.parquet",
+      "url": "https://drive.usercontent.google.com/download?id=1M9sqKdcNkQIE5byZAooX_LWVnfZ5KDOO&export=download&confirm=t",
+      "bytes": 20202905,
+      "sha256": "dd7531184d926da879f7df5c81c41f007d6c43f6453613e8df70292ce5e1c9ba"
+    },
+    {
+      "path": "raw/factor_returns_1min-2015-2020/201512.parquet",
+      "url": "https://drive.usercontent.google.com/download?id=1swDIr9G6hC6c0BQh1_wETXcB9Tt3h7gQ&export=download&confirm=t",
+      "bytes": 22523842,
+      "sha256": "8246ebdc54755621eb1bd594ecad44e916690b750e6832884967600fdd8174e7"
+    },
+    {
+      "path": "raw/factor_returns_1min-2015-2020/201601.parquet",
+      "url": "https://drive.usercontent.google.com/download?id=1JbEEmw4EZ9g68lxtXXU5kFL_pKFudTOs&export=download&confirm=t",
+      "bytes": 19680450,
+      "sha256": "df4665f781a87125fefc550913a338ba47fb848941b2ae6a00b96c8e081ad2a3"
+    },
+    {
+      "path": "raw/factor_returns_1min-2015-2020/201602.parquet",
+      "url": "https://drive.usercontent.google.com/download?id=1Ib-TYLZ_RMnj2WuTQL1rXor2N3_YZAzL&export=download&confirm=t",
+      "bytes": 20679780,
+      "sha256": "6bdfac0ec4c22810fbb1c625b85b64e96a21c5801694ccb3f43f7a2f71c85a19"
+    },
+    {
+      "path": "raw/factor_returns_1min-2015-2020/201603.parquet",
+      "url": "https://drive.usercontent.google.com/download?id=1_J0-6mEG4hMTI8oxr4DIUM7bVDXa0JzI&export=download&confirm=t",
+      "bytes": 23020915,
+      "sha256": "860586034b0d708a58da46a130809300c1d53781c1762b11504944ec91d702d0"
+    },
+    {
+      "path": "raw/factor_returns_1min-2015-2020/201604.parquet",
+      "url": "https://drive.usercontent.google.com/download?id=1H1y3DnigXOJhz6u0hCDGZWJIpPmglGlp&export=download&confirm=t",
+      "bytes": 21948488,
+      "sha256": "b1fd6dd3cf06e4616ad37fb8a988daa1f560b1651947020915f51260ace8be2f"
+    },
+    {
+      "path": "raw/factor_returns_1min-2015-2020/201605.parquet",
+      "url": "https://drive.usercontent.google.com/download?id=1Dp8-KtwbwtETljahLVRVXq3NR9aY8AXK&export=download&confirm=t",
+      "bytes": 21944562,
+      "sha256": "ec6010ef6d645126a88d81114e4892bebe13251dbefee54cc21ad9fa77618358"
+    },
+    {
+      "path": "raw/factor_returns_1min-2015-2020/201606.parquet",
+      "url": "https://drive.usercontent.google.com/download?id=1K9fCbUCQHMsj1IxAcZRuyhXQE-SJ0Vmz&export=download&confirm=t",
+      "bytes": 22989582,
+      "sha256": "6193a0fb7f8aeddbb8a86e0fe118a397401fe663748cca0b32db22ee5ee002e2"
+    },
+    {
+      "path": "raw/factor_returns_1min-2015-2020/201607.parquet",
+      "url": "https://drive.usercontent.google.com/download?id=1-iwduIJ6LIbEUO9QRU_cpfDkxN7n-Z-A&export=download&confirm=t",
+      "bytes": 20651862,
+      "sha256": "3fa20157f4b61292b7bac78b36b9da3bf98a0f77c83e2e4fedf21bd79d3b54d6"
+    },
+    {
+      "path": "raw/factor_returns_1min-2015-2020/201608.parquet",
+      "url": "https://drive.usercontent.google.com/download?id=1mx_W-UDyo4NaWi8ETifP2vQC7LvxGyVP&export=download&confirm=t",
+      "bytes": 24007011,
+      "sha256": "852c42315fb6f039a5a081ca9a86ecf6c59de503220311e05141911135c967ed"
+    },
+    {
+      "path": "raw/factor_returns_1min-2015-2020/201609.parquet",
+      "url": "https://drive.usercontent.google.com/download?id=12TVk3YJZXh4t7s8wz-mfDDvSdPR6al_9&export=download&confirm=t",
+      "bytes": 21946998,
+      "sha256": "c5e8f3a578fff004b9eaf56daa2581338d4268bbc539b2f104c5c580736fb089"
+    },
+    {
+      "path": "raw/factor_returns_1min-2015-2020/201610.parquet",
+      "url": "https://drive.usercontent.google.com/download?id=1p5GvXQ6W99UwsvNMpCGsmVWhsFDSxgBY&export=download&confirm=t",
+      "bytes": 21937099,
+      "sha256": "00965277477f454b675d275f4776ffe3a8c68a8daa81c439ae8b29043ea02540"
+    },
+    {
+      "path": "raw/factor_returns_1min-2015-2020/201611.parquet",
+      "url": "https://drive.usercontent.google.com/download?id=19t1g_XIU-5xan6U2uxk4OoLVrZjD9hsT&export=download&confirm=t",
+      "bytes": 21208805,
+      "sha256": "23de345af7359c81c38795e2e860d76708c3aff58995c2f670582457c0547acf"
+    },
+    {
+      "path": "raw/factor_returns_1min-2015-2020/201612.parquet",
+      "url": "https://drive.usercontent.google.com/download?id=1JSPTcgpwwBCdwhq4lwt8If6L2S3oi_Dv&export=download&confirm=t",
+      "bytes": 21945055,
+      "sha256": "fd67f2a02683791db8fcd55c3b909cffa7951b79e80c6fdcfe9109e3b19a3f0e"
+    },
+    {
+      "path": "raw/factor_returns_1min-2015-2020/201701.parquet",
+      "url": "https://drive.usercontent.google.com/download?id=1Jh_zuj5Y0gJsdpdOKpwRpnwHDyobXtPJ&export=download&confirm=t",
+      "bytes": 20673110,
+      "sha256": "3e8379a76309c51a0181049e0c958042261bca56db6a1c5c8206d9eb06d3db41"
+    },
+    {
+      "path": "raw/factor_returns_1min-2015-2020/201702.parquet",
+      "url": "https://drive.usercontent.google.com/download?id=1D79kEoAWfTsfzzLs_n9r6XMb5m-04eTr&export=download&confirm=t",
+      "bytes": 19616320,
+      "sha256": "2d94c8d3f9bb8eaf2abe5a469a10dc115e0608cbaa74c95644f2958d2be93155"
+    },
+    {
+      "path": "raw/factor_returns_1min-2015-2020/201703.parquet",
+      "url": "https://drive.usercontent.google.com/download?id=1XcNDKrwm5I4D6ZTz08mWpseEwi9Ckczh&export=download&confirm=t",
+      "bytes": 24004382,
+      "sha256": "3f29fd218b3abc2b9290365b6000ab0a8e98eb4da37ee0841ec2fc60d131fe3c"
+    },
+    {
+      "path": "raw/factor_returns_1min-2015-2020/201704.parquet",
+      "url": "https://drive.usercontent.google.com/download?id=10uS3V9nFaHllNpbZmxDb_puSsDBxbgvt&export=download&confirm=t",
+      "bytes": 19617721,
+      "sha256": "b38fcfacbaf453d1cc2933a2818c92930a469c6f91c04e32057bb41221829a93"
+    },
+    {
+      "path": "raw/factor_returns_1min-2015-2020/201705.parquet",
+      "url": "https://drive.usercontent.google.com/download?id=138nSE-XLsJp1BQxYuIjZjANCU7QXpjt0&export=download&confirm=t",
+      "bytes": 22973367,
+      "sha256": "b5419c6b15cbf5051bd63236435b7b726bde0615b1c9dea69f54f2048e5fdc27"
+    },
+    {
+      "path": "raw/factor_returns_1min-2015-2020/201706.parquet",
+      "url": "https://drive.usercontent.google.com/download?id=1II4aogKkd9RrBjQ9b_cNKH9fNurZ3lkB&export=download&confirm=t",
+      "bytes": 22974908,
+      "sha256": "55cba26522e3e1d759b2087a7fac611bd27a3386fc7efbb4acc02c0da48ce6b5"
+    },
+    {
+      "path": "raw/factor_returns_1min-2015-2020/201707.parquet",
+      "url": "https://drive.usercontent.google.com/download?id=1FLZ_Ls5I0BS4NgBNvG_TKa2hjiz2MA_5&export=download&confirm=t",
+      "bytes": 20173834,
+      "sha256": "7679e79d1ff671280322327785e2b48266bff430bba7514ead0a86a214b52bfa"
+    },
+    {
+      "path": "raw/factor_returns_1min-2015-2020/201708.parquet",
+      "url": "https://drive.usercontent.google.com/download?id=1esw2q6dlzf33kWqPV8z0m5p_daoSzVyB&export=download&confirm=t",
+      "bytes": 23990658,
+      "sha256": "50a29965a48cb50502fac7fb8d9cd372d800cdd7e8e7dc4a6b80b6705e02457c"
+    },
+    {
+      "path": "raw/factor_returns_1min-2015-2020/201709.parquet",
+      "url": "https://drive.usercontent.google.com/download?id=1VjFiMzQSMuq8ppRJpq0i-IN1pvaNbK9k&export=download&confirm=t",
+      "bytes": 20629732,
+      "sha256": "7dd571206db0afefde2393d0dd952bc294126f2c962371466235882918f7f429"
+    },
+    {
+      "path": "raw/factor_returns_1min-2015-2020/201710.parquet",
+      "url": "https://drive.usercontent.google.com/download?id=1ycd7TY6rUQSXrRA3PKgquNV-Q4ZMROJG&export=download&confirm=t",
+      "bytes": 22946377,
+      "sha256": "42ddc3676936e5d255c72a78a1d5659043aaf4606cc2b019e8167dd4ef17cecb"
+    },
+    {
+      "path": "raw/factor_returns_1min-2015-2020/201711.parquet",
+      "url": "https://drive.usercontent.google.com/download?id=1V0SLcJNhr5ejxJRZX_tQq0Dh6__mxtAE&export=download&confirm=t",
+      "bytes": 21177691,
+      "sha256": "c0fa6ef85ab11c7ee0786b7544b97c581594b2f7b26d15c7ce9c90e5e725e676"
+    },
+    {
+      "path": "raw/factor_returns_1min-2015-2020/201712.parquet",
+      "url": "https://drive.usercontent.google.com/download?id=1v8bG3dvGokIWr96Bekk6Ydk7ETaNKKDZ&export=download&confirm=t",
+      "bytes": 20612312,
+      "sha256": "26675b11743206ed94c4a88be76dad68a3a743e8afd722356c59c006538dd2dd"
+    },
+    {
+      "path": "raw/factor_returns_1min-2015-2020/201801.parquet",
+      "url": "https://drive.usercontent.google.com/download?id=1DdDTcOOXPbqDpvaxQuaxavlM1SszeEkU&export=download&confirm=t",
+      "bytes": 21935038,
+      "sha256": "0d1f395be69062d4e528586cacb2dbe4db071bc8fe48f6e78fe303e66690e53d"
+    },
+    {
+      "path": "raw/factor_returns_1min-2015-2020/201802.parquet",
+      "url": "https://drive.usercontent.google.com/download?id=14XsPWPyejoZ0CxMeR9wyiqPCRWgMnPL4&export=download&confirm=t",
+      "bytes": 19637824,
+      "sha256": "cd1d5896ea9e038a2a15147fbb9ac7961fb5506f6edec5928c143a49243b54a9"
+    },
+    {
+      "path": "raw/factor_returns_1min-2015-2020/201803.parquet",
+      "url": "https://drive.usercontent.google.com/download?id=1wsfjhw0-7YMjH_LxOLRoZimrG7aYnKjZ&export=download&confirm=t",
+      "bytes": 21943389,
+      "sha256": "7108ddd20015625a80693485c49155350432764ef4144cfc7234c2dc1d344389"
+    },
+    {
+      "path": "raw/factor_returns_1min-2015-2020/201804.parquet",
+      "url": "https://drive.usercontent.google.com/download?id=1isQMlK2IHNTf1IdKsVY0N5Ladu9luQBx&export=download&confirm=t",
+      "bytes": 21935412,
+      "sha256": "ab3096f77c9881ff7476e767db77e766de2f72c85fe7ff4c32e753d393784583"
+    },
+    {
+      "path": "raw/factor_returns_1min-2015-2020/201805.parquet",
+      "url": "https://drive.usercontent.google.com/download?id=1pvyDLLtGfW6BBgkWj32Ocd8SktYAHzBd&export=download&confirm=t",
+      "bytes": 22976490,
+      "sha256": "a86f2628b871e72bb2150fb6240b92e234fa7ba1ed59d423b6e519c206f3a8d8"
+    },
+    {
+      "path": "raw/factor_returns_1min-2015-2020/201806.parquet",
+      "url": "https://drive.usercontent.google.com/download?id=1ogZrQp99UzDFBV1_F_wuKUIyVzVfEViW&export=download&confirm=t",
+      "bytes": 21927713,
+      "sha256": "1da5511faadddd743829b19a7e7d8591846817080b3679035dd85f5fdd57e266"
+    },
+    {
+      "path": "raw/factor_returns_1min-2015-2020/201807.parquet",
+      "url": "https://drive.usercontent.google.com/download?id=130zWKrCbaHAyWXDPUmVmuB-HN1SsMWgB&export=download&confirm=t",
+      "bytes": 21188399,
+      "sha256": "10d23ea9d4593e1b080c6d24231618865fe58d3bb63ab77595eb4e53794ea145"
+    },
+    {
+      "path": "raw/factor_returns_1min-2015-2020/201808.parquet",
+      "url": "https://drive.usercontent.google.com/download?id=16RM1h67hOKPzvHLHqK13-Syvf2W0yxD2&export=download&confirm=t",
+      "bytes": 23977018,
+      "sha256": "b9d00dbf2e1dd3b6fb41218d702803d56dec00a0c96ed9a426538842ea90a2a8"
+    },
+    {
+      "path": "raw/factor_returns_1min-2015-2020/201809.parquet",
+      "url": "https://drive.usercontent.google.com/download?id=1Gv9eybiZL-ugiCQj9l4lL-6XR5JLvKnd&export=download&confirm=t",
+      "bytes": 19606216,
+      "sha256": "00dc40d0b4effb4631b8e38afc1b69250e2d21cc2e3d958b2d60143b1954e063"
+    },
+    {
+      "path": "raw/factor_returns_1min-2015-2020/201810.parquet",
+      "url": "https://drive.usercontent.google.com/download?id=1ts81mXnelS2EAtNRwSnbsgVvprM_xbz_&export=download&confirm=t",
+      "bytes": 24031031,
+      "sha256": "8ff9ca0e4b0dd80120f132f839a44ba785898237e05bbd33ba2b0be0509b9d4b"
+    },
+    {
+      "path": "raw/factor_returns_1min-2015-2020/201811.parquet",
+      "url": "https://drive.usercontent.google.com/download?id=1YPqBLQRovRow6I7A4dHEeUIvbvIRumhs&export=download&confirm=t",
+      "bytes": 21221366,
+      "sha256": "3cea3fbb878db1736dbb12562940bdd8c86dfedcdf310a4f7f6e699a1fbf6fcb"
+    },
+    {
+      "path": "raw/factor_returns_1min-2015-2020/201812.parquet",
+      "url": "https://drive.usercontent.google.com/download?id=13I0WsR2tMyhL5aoujdSxy4tDBPkbls2s&export=download&confirm=t",
+      "bytes": 19188340,
+      "sha256": "6d1836df39de0ceba52c92d6df32b64e4d019b37862ac7ad9d15561938ff4dbf"
+    },
+    {
+      "path": "raw/factor_returns_1min-2015-2020/201901.parquet",
+      "url": "https://drive.usercontent.google.com/download?id=1L94rQ89ZHauR67lOPuKOaC6EMh1l0_Fn&export=download&confirm=t",
+      "bytes": 21972366,
+      "sha256": "f9bb47de01fcf3e1476c350eb4d183d18e6e7497b86f88965063c48dd4a7b714"
+    },
+    {
+      "path": "raw/factor_returns_1min-2015-2020/201902.parquet",
+      "url": "https://drive.usercontent.google.com/download?id=1ihJUG76f5fQA4myv5-Adb6OcwYV2-0IK&export=download&confirm=t",
+      "bytes": 19643044,
+      "sha256": "abde6e3f8c527a3891dcb90c3163c9bc182ecfdfb32dc1aa84a72dbc093b9232"
+    },
+    {
+      "path": "raw/factor_returns_1min-2015-2020/201903.parquet",
+      "url": "https://drive.usercontent.google.com/download?id=1ryfNJPCAL69sx_b7jnG6EOSANWV6EivD&export=download&confirm=t",
+      "bytes": 21958374,
+      "sha256": "ccfe2e269dbfdd8caecd1217f6c80471c85d4c8a57e1c4f1c0a2d66dcf49a153"
+    },
+    {
+      "path": "raw/factor_returns_1min-2015-2020/201904.parquet",
+      "url": "https://drive.usercontent.google.com/download?id=1tS0JcwBER9gbTxKmXYKWsZzICplDYWFG&export=download&confirm=t",
+      "bytes": 21944213,
+      "sha256": "2788475c6f516d634c6e32b1d66ce3318b948c99f795d915d71354f7215173f5"
+    },
+    {
+      "path": "raw/factor_returns_1min-2015-2020/201905.parquet",
+      "url": "https://drive.usercontent.google.com/download?id=1k3Z4TxvBwZH007K8osEefIC-Ol0eqtwz&export=download&confirm=t",
+      "bytes": 23006682,
+      "sha256": "f387e93e4a07a9cf9002efd70fe2c6fc46a0a862ffd9291290189117460a3e24"
+    },
+    {
+      "path": "raw/factor_returns_1min-2015-2020/201906.parquet",
+      "url": "https://drive.usercontent.google.com/download?id=1_zP_i8mrCCKCSi0IjusMfBbeUiyRD2FW&export=download&confirm=t",
+      "bytes": 20688948,
+      "sha256": "0a1e1c2e6191d66767eb04feb2773a54ae52b2ea2ecfb1e63002d8b9df7c87c6"
+    },
+    {
+      "path": "raw/factor_returns_1min-2015-2020/201907.parquet",
+      "url": "https://drive.usercontent.google.com/download?id=1vYQrsyXFOJWKy6hhvejxfSmjl2yq_Ucg&export=download&confirm=t",
+      "bytes": 22551387,
+      "sha256": "43edb4540adc25370f68cabc5b3d8d01d12d652a5d698b67e1c5d5e080ff8f87"
+    },
+    {
+      "path": "raw/factor_returns_1min-2015-2020/201908.parquet",
+      "url": "https://drive.usercontent.google.com/download?id=1RwQ4Ct_qscZUbnIJShPb3zq1d2nFzmAJ&export=download&confirm=t",
+      "bytes": 23033915,
+      "sha256": "57ce7ee838bed80b333a492845186067dd720ace304d376019ad576fd9e10dbf"
+    },
+    {
+      "path": "raw/factor_returns_1min-2015-2020/201909.parquet",
+      "url": "https://drive.usercontent.google.com/download?id=1lD115ZvCygKhLTEuxA9jFGVKJtYNcKHK&export=download&confirm=t",
+      "bytes": 20699237,
+      "sha256": "32f8924ec30733a78ff40b15791289281c230a76d19064a80c6ff82f66cb0eed"
+    },
+    {
+      "path": "raw/factor_returns_1min-2015-2020/201910.parquet",
+      "url": "https://drive.usercontent.google.com/download?id=178_3nwQHsn2ywiW7wX5KNAObG2ZU8kiG&export=download&confirm=t",
+      "bytes": 24056432,
+      "sha256": "680e9788bd8805868f6ea717ea8f4e3ee094553be4e035a9cebeabb8428b7b8c"
+    },
+    {
+      "path": "raw/factor_returns_1min-2015-2020/201911.parquet",
+      "url": "https://drive.usercontent.google.com/download?id=1jLH6bRJIcLvrsmxBrWWKA3FFXiTGinjh&export=download&confirm=t",
+      "bytes": 20216689,
+      "sha256": "1a9d020071a39aa625c46dc49a0cd0b6585a6e6c634094b065cca18d097c0d51"
+    },
+    {
+      "path": "raw/factor_returns_1min-2015-2020/201912.parquet",
+      "url": "https://drive.usercontent.google.com/download?id=1MGDWru-f-S9MoKidQREuYqt4_T4HAphX&export=download&confirm=t",
+      "bytes": 21235700,
+      "sha256": "37056abcae82d28913aef59e27a54091a3e9d6c30198bdbd99e8924eec5594c6"
+    },
+    {
+      "path": "raw/factor_returns_1min-2015-2020/202001.parquet",
+      "url": "https://drive.usercontent.google.com/download?id=1sUJ1cP-2CYO168FC74sVEpC9nQ6CqX3M&export=download&confirm=t",
+      "bytes": 21978356,
+      "sha256": "e735a28252107e159c3b7937d21fdd6152f7b643614881e376fc9085ec4b9707"
+    },
+    {
+      "path": "raw/factor_returns_1min-2015-2020/202002.parquet",
+      "url": "https://drive.usercontent.google.com/download?id=1HabIIz11NCg_m1YaGTsjHx9YwYwREADD&export=download&confirm=t",
+      "bytes": 19670989,
+      "sha256": "0dc851a0014590c0246c3e411c18bd697acb23b8f31220a1fb34f2bffa5b86b1"
+    },
+    {
+      "path": "raw/factor_returns_1min-2015-2020/202003.parquet",
+      "url": "https://drive.usercontent.google.com/download?id=1FwHj56Jg7aCcbuNo11QfiUj3TC0rtpla&export=download&confirm=t",
+      "bytes": 23042226,
+      "sha256": "f6323f0351f2b57071b407f0a937d9d2e450bea207c7ce80a39dc8d13bad7636"
+    },
+    {
+      "path": "raw/factor_returns_1min-2015-2020/202004.parquet",
+      "url": "https://drive.usercontent.google.com/download?id=1gM4ycAj-wrXSJeNvB1h4kE-ZYMxO18rX&export=download&confirm=t",
+      "bytes": 22007977,
+      "sha256": "b57794246778e49a5ff97ba39acc61d6f95bc7e32e3ba3141a2d59bb9205e73d"
+    },
+    {
+      "path": "raw/factor_returns_1min-2015-2020/202005.parquet",
+      "url": "https://drive.usercontent.google.com/download?id=1j3GZ3LSgyfAFWYydOniVjiqvMKc3DWO9&export=download&confirm=t",
+      "bytes": 20700555,
+      "sha256": "cf840e785fd289d815441fd96a9cb801ca0e87252668739324ea577954c9144a"
+    },
+    {
+      "path": "raw/factor_returns_1min-2015-2020/202006.parquet",
+      "url": "https://drive.usercontent.google.com/download?id=1RvX1XDuE5MvLzO8Bm5a3YtB_cWXI298o&export=download&confirm=t",
+      "bytes": 23049726,
+      "sha256": "b0efa71a0d36f8ff477ee4857f357c4bf7d00f37019417152c414d2776135d9f"
+    },
+    {
+      "path": "raw/factor_returns_1min-2015-2020/202007.parquet",
+      "url": "https://drive.usercontent.google.com/download?id=1Yal4ZltDAwgcHckrqq8hzJ6mHwE3RExu&export=download&confirm=t",
+      "bytes": 23040359,
+      "sha256": "1e873b16d22a2bf005fe1380ba7460a022865ce56cc51a56bfebb57ff83ba7d9"
+    },
+    {
+      "path": "raw/factor_returns_1min-2015-2020/202008.parquet",
+      "url": "https://drive.usercontent.google.com/download?id=1rYNGm6j-m4ahi97-1uhhHZOaASUJgale&export=download&confirm=t",
+      "bytes": 21972758,
+      "sha256": "890614ae9d0f917f168f454ffba859bf75df33f0f6f82cc90b7e28bb61d9072b"
+    },
+    {
+      "path": "raw/factor_returns_1min-2015-2020/202009.parquet",
+      "url": "https://drive.usercontent.google.com/download?id=1pifK-IgCowHZ1ed5SachK31yVmS3scuJ&export=download&confirm=t",
+      "bytes": 22002411,
+      "sha256": "c1badd770d8c9682b357ddf965db961837050afd287cdcfae3b39b81e3465fd6"
+    },
+    {
+      "path": "raw/factor_returns_1min-2015-2020/202010.parquet",
+      "url": "https://drive.usercontent.google.com/download?id=1kfJYtoocfNmwC0KsiBpHzeZbaJC7RRq9&export=download&confirm=t",
+      "bytes": 23001588,
+      "sha256": "f7faf8ef71901065348b3a24422984383da71e163f1dd532fe5c0fa6969564f8"
+    },
+    {
+      "path": "raw/factor_returns_1min-2015-2020/202011.parquet",
+      "url": "https://drive.usercontent.google.com/download?id=1LRDcQtGXksy0g4-Bo6Ei57kt4xdtcAbD&export=download&confirm=t",
+      "bytes": 20204262,
+      "sha256": "504f5a41ca0de6b85e63f65f8de2c5facba4f21bae2d1bbab99feebbf47c9c48"
+    },
+    {
+      "path": "raw/factor_returns_1min-2015-2020/202012.parquet",
+      "url": "https://drive.usercontent.google.com/download?id=1J7przHt9pewEf26sTY1ROkASuQvWIDHT&export=download&confirm=t",
+      "bytes": 22525506,
+      "sha256": "f55bfb2d63b42acbb01764a318de96dfac525429ccca586f897ab4edd1e20c16"
+    }
+  ],
+  "panel_files": [
+    {
+      "path": "panel/2015_days.npy",
+      "bytes": 2608,
+      "sha256": "688a8dc9c02c75b316d481a51bd50550cdab94380f0d806eab89088cb767fd0b"
+    },
+    {
+      "path": "panel/2015_x.npy",
+      "bytes": 52615808,
+      "sha256": "e900c8e18b6092fe2e46447752a224a4842ed36baaa9fe2b25ca0298a5a5712d"
+    },
+    {
+      "path": "panel/2015_y.npy",
+      "bytes": 967328,
+      "sha256": "93c5c34e82039b0fb94867eace0f0783c4da1687798248af1fcdcade266eb31f"
+    },
+    {
+      "path": "panel/2016_days.npy",
+      "bytes": 10168,
+      "sha256": "b763ca091b5d50dc5026b0357f36127f2506270ffcd1cbfb1ceed2240fca53fb"
+    },
+    {
+      "path": "panel/2016_x.npy",
+      "bytes": 213008768,
+      "sha256": "fa460318f0ff819015a6e842c1b4293e10db186a3a10334cfcec50cfddc7fa80"
+    },
+    {
+      "path": "panel/2016_y.npy",
+      "bytes": 3915728,
+      "sha256": "066b229f676d98c66d2b23dd5de134cf3bab4f52307e72f06d05bc25a7190b3d"
+    },
+    {
+      "path": "panel/2017_days.npy",
+      "bytes": 10088,
+      "sha256": "cd923aa0869ec9a4f66b910a568276ccb8e893267ccbac4d0f408efe0ba95348"
+    },
+    {
+      "path": "panel/2017_x.npy",
+      "bytes": 211311488,
+      "sha256": "3afa006f6223b7d62cb96a08edc72d662e6876a49fb8483506be8d82864facc0"
+    },
+    {
+      "path": "panel/2017_y.npy",
+      "bytes": 3884528,
+      "sha256": "fb7cbf191ffc49338bae6385b2c933b400d325642de4d80fe154881eeeb227aa"
+    },
+    {
+      "path": "panel/2018_days.npy",
+      "bytes": 10048,
+      "sha256": "45513108bc96623f9abc4a5eec915f6e82c68f5533a896d5f94fd6a35562d71f"
+    },
+    {
+      "path": "panel/2018_x.npy",
+      "bytes": 210462848,
+      "sha256": "30187f29c1e51d26bacb34160c5e563da99e1a52a6767d6defb671ac76429597"
+    },
+    {
+      "path": "panel/2018_y.npy",
+      "bytes": 3868928,
+      "sha256": "8edb20ff98d5e3c196d17a7767c4eeb107ef259947d05fc811bd3f75370488a1"
+    },
+    {
+      "path": "panel/2019_days.npy",
+      "bytes": 10088,
+      "sha256": "b75e787ceebfadc362c299b5dd0d8dbc57058564ae6ffe9748b3daabf32b71dc"
+    },
+    {
+      "path": "panel/2019_x.npy",
+      "bytes": 211311488,
+      "sha256": "6d8e3fb5e873f055eb21d6e87d736990ac21673dd7b09a8edee6e493c6f04880"
+    },
+    {
+      "path": "panel/2019_y.npy",
+      "bytes": 3884528,
+      "sha256": "f1a4f14cdb304dd7c02487c5ccf4ad73903fc904318bc9cbd4fb53e21656c4f2"
+    },
+    {
+      "path": "panel/2020_days.npy",
+      "bytes": 10008,
+      "sha256": "477bce28eb916c7f17fb499a39d419bff25927510ccd8088c9f06bfdce372b0c"
+    },
+    {
+      "path": "panel/2020_x.npy",
+      "bytes": 209614208,
+      "sha256": "1fb01e3ccb1da8dc371ea8c52ccc85812507ab3cda1afbd109aafc5182f1b95d"
+    },
+    {
+      "path": "panel/2020_y.npy",
+      "bytes": 3853328,
+      "sha256": "33d92dae7d2b1b7c05353ebaeecf2eecf69e9562685736ff64b18a2dc881cefe"
+    }
+  ]
+}

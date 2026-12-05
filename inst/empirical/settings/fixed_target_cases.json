@@ -1,0 +1,394 @@
+[
+  {
+    "case": "2018-01_NVDA",
+    "year": 2018,
+    "month": 1,
+    "asset": "NVDA",
+    "confirmed": true
+  },
+  {
+    "case": "2018-02_NVDA",
+    "year": 2018,
+    "month": 2,
+    "asset": "NVDA",
+    "confirmed": true
+  },
+  {
+    "case": "2018-03_META",
+    "year": 2018,
+    "month": 3,
+    "asset": "META",
+    "confirmed": true
+  },
+  {
+    "case": "2018-03_MSFT",
+    "year": 2018,
+    "month": 3,
+    "asset": "MSFT",
+    "confirmed": true
+  },
+  {
+    "case": "2018-03_NVDA",
+    "year": 2018,
+    "month": 3,
+    "asset": "NVDA",
+    "confirmed": true
+  },
+  {
+    "case": "2018-04_META",
+    "year": 2018,
+    "month": 4,
+    "asset": "META",
+    "confirmed": false
+  },
+  {
+    "case": "2018-04_MSFT",
+    "year": 2018,
+    "month": 4,
+    "asset": "MSFT",
+    "confirmed": false
+  },
+  {
+    "case": "2018-04_NVDA",
+    "year": 2018,
+    "month": 4,
+    "asset": "NVDA",
+    "confirmed": true
+  },
+  {
+    "case": "2018-05_META",
+    "year": 2018,
+    "month": 5,
+    "asset": "META",
+    "confirmed": true
+  },
+  {
+    "case": "2018-05_NVDA",
+    "year": 2018,
+    "month": 5,
+    "asset": "NVDA",
+    "confirmed": true
+  },
+  {
+    "case": "2018-06_META",
+    "year": 2018,
+    "month": 6,
+    "asset": "META",
+    "confirmed": true
+  },
+  {
+    "case": "2018-06_NVDA",
+    "year": 2018,
+    "month": 6,
+    "asset": "NVDA",
+    "confirmed": true
+  },
+  {
+    "case": "2018-07_NVDA",
+    "year": 2018,
+    "month": 7,
+    "asset": "NVDA",
+    "confirmed": true
+  },
+  {
+    "case": "2018-08_META",
+    "year": 2018,
+    "month": 8,
+    "asset": "META",
+    "confirmed": true
+  },
+  {
+    "case": "2018-08_NVDA",
+    "year": 2018,
+    "month": 8,
+    "asset": "NVDA",
+    "confirmed": false
+  },
+  {
+    "case": "2018-10_META",
+    "year": 2018,
+    "month": 10,
+    "asset": "META",
+    "confirmed": false
+  },
+  {
+    "case": "2018-10_NVDA",
+    "year": 2018,
+    "month": 10,
+    "asset": "NVDA",
+    "confirmed": false
+  },
+  {
+    "case": "2018-11_META",
+    "year": 2018,
+    "month": 11,
+    "asset": "META",
+    "confirmed": true
+  },
+  {
+    "case": "2018-11_NVDA",
+    "year": 2018,
+    "month": 11,
+    "asset": "NVDA",
+    "confirmed": true
+  },
+  {
+    "case": "2018-12_META",
+    "year": 2018,
+    "month": 12,
+    "asset": "META",
+    "confirmed": false
+  },
+  {
+    "case": "2019-01_NVDA",
+    "year": 2019,
+    "month": 1,
+    "asset": "NVDA",
+    "confirmed": true
+  },
+  {
+    "case": "2019-02_NVDA",
+    "year": 2019,
+    "month": 2,
+    "asset": "NVDA",
+    "confirmed": true
+  },
+  {
+    "case": "2019-03_NVDA",
+    "year": 2019,
+    "month": 3,
+    "asset": "NVDA",
+    "confirmed": true
+  },
+  {
+    "case": "2019-04_NVDA",
+    "year": 2019,
+    "month": 4,
+    "asset": "NVDA",
+    "confirmed": true
+  },
+  {
+    "case": "2019-05_MSFT",
+    "year": 2019,
+    "month": 5,
+    "asset": "MSFT",
+    "confirmed": false
+  },
+  {
+    "case": "2019-05_NVDA",
+    "year": 2019,
+    "month": 5,
+    "asset": "NVDA",
+    "confirmed": true
+  },
+  {
+    "case": "2019-06_MSFT",
+    "year": 2019,
+    "month": 6,
+    "asset": "MSFT",
+    "confirmed": false
+  },
+  {
+    "case": "2019-07_META",
+    "year": 2019,
+    "month": 7,
+    "asset": "META",
+    "confirmed": false
+  },
+  {
+    "case": "2019-07_NVDA",
+    "year": 2019,
+    "month": 7,
+    "asset": "NVDA",
+    "confirmed": true
+  },
+  {
+    "case": "2019-09_META",
+    "year": 2019,
+    "month": 9,
+    "asset": "META",
+    "confirmed": true
+  },
+  {
+    "case": "2019-09_MSFT",
+    "year": 2019,
+    "month": 9,
+    "asset": "MSFT",
+    "confirmed": false
+  },
+  {
+    "case": "2019-09_NVDA",
+    "year": 2019,
+    "month": 9,
+    "asset": "NVDA",
+    "confirmed": true
+  },
+  {
+    "case": "2019-10_META",
+    "year": 2019,
+    "month": 10,
+    "asset": "META",
+    "confirmed": true
+  },
+  {
+    "case": "2019-10_MSFT",
+    "year": 2019,
+    "month": 10,
+    "asset": "MSFT",
+    "confirmed": false
+  },
+  {
+    "case": "2019-10_NVDA",
+    "year": 2019,
+    "month": 10,
+    "asset": "NVDA",
+    "confirmed": true
+  },
+  {
+    "case": "2019-11_META",
+    "year": 2019,
+    "month": 11,
+    "asset": "META",
+    "confirmed": false
+  },
+  {
+    "case": "2019-11_NVDA",
+    "year": 2019,
+    "month": 11,
+    "asset": "NVDA",
+    "confirmed": true
+  },
+  {
+    "case": "2019-12_META",
+    "year": 2019,
+    "month": 12,
+    "asset": "META",
+    "confirmed": false
+  },
+  {
+    "case": "2019-12_NVDA",
+    "year": 2019,
+    "month": 12,
+    "asset": "NVDA",
+    "confirmed": true
+  },
+  {
+    "case": "2020-01_META",
+    "year": 2020,
+    "month": 1,
+    "asset": "META",
+    "confirmed": false
+  },
+  {
+    "case": "2020-02_META",
+    "year": 2020,
+    "month": 2,
+    "asset": "META",
+    "confirmed": true
+  },
+  {
+    "case": "2020-02_NVDA",
+    "year": 2020,
+    "month": 2,
+    "asset": "NVDA",
+    "confirmed": false
+  },
+  {
+    "case": "2020-03_META",
+    "year": 2020,
+    "month": 3,
+    "asset": "META",
+    "confirmed": false
+  },
+  {
+    "case": "2020-03_NVDA",
+    "year": 2020,
+    "month": 3,
+    "asset": "NVDA",
+    "confirmed": true
+  },
+  {
+    "case": "2020-04_META",
+    "year": 2020,
+    "month": 4,
+    "asset": "META",
+    "confirmed": true
+  },
+  {
+    "case": "2020-04_NVDA",
+    "year": 2020,
+    "month": 4,
+    "asset": "NVDA",
+    "confirmed": false
+  },
+  {
+    "case": "2020-05_MSFT",
+    "year": 2020,
+    "month": 5,
+    "asset": "MSFT",
+    "confirmed": true
+  },
+  {
+    "case": "2020-05_NVDA",
+    "year": 2020,
+    "month": 5,
+    "asset": "NVDA",
+    "confirmed": true
+  },
+  {
+    "case": "2020-06_META",
+    "year": 2020,
+    "month": 6,
+    "asset": "META",
+    "confirmed": false
+  },
+  {
+    "case": "2020-06_NVDA",
+    "year": 2020,
+    "month": 6,
+    "asset": "NVDA",
+    "confirmed": true
+  },
+  {
+    "case": "2020-07_MSFT",
+    "year": 2020,
+    "month": 7,
+    "asset": "MSFT",
+    "confirmed": true
+  },
+  {
+    "case": "2020-08_META",
+    "year": 2020,
+    "month": 8,
+    "asset": "META",
+    "confirmed": false
+  },
+  {
+    "case": "2020-08_NVDA",
+    "year": 2020,
+    "month": 8,
+    "asset": "NVDA",
+    "confirmed": true
+  },
+  {
+    "case": "2020-10_NVDA",
+    "year": 2020,
+    "month": 10,
+    "asset": "NVDA",
+    "confirmed": false
+  },
+  {
+    "case": "2020-11_META",
+    "year": 2020,
+    "month": 11,
+    "asset": "META",
+    "confirmed": false
+  },
+  {
+    "case": "2020-12_NVDA",
+    "year": 2020,
+    "month": 12,
+    "asset": "NVDA",
+    "confirmed": false
+  }
+]

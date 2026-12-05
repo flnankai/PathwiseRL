@@ -1,0 +1,175 @@
+{
+  "scenario": "monthly",
+  "profile": "full",
+  "development_cases": [
+    "2017-01_AMZN",
+    "2017-01_META",
+    "2017-01_MSFT",
+    "2017-01_NVDA",
+    "2017-02_AMZN",
+    "2017-02_META",
+    "2017-02_MSFT",
+    "2017-02_NVDA",
+    "2017-03_AMZN",
+    "2017-03_META",
+    "2017-03_MSFT",
+    "2017-03_NVDA",
+    "2017-04_AMZN",
+    "2017-04_META",
+    "2017-04_MSFT",
+    "2017-04_NVDA",
+    "2017-05_AMZN",
+    "2017-05_META",
+    "2017-05_MSFT",
+    "2017-05_NVDA",
+    "2017-06_AMZN",
+    "2017-06_GOOGL",
+    "2017-06_META",
+    "2017-06_MSFT",
+    "2017-06_NVDA",
+    "2017-07_AMZN",
+    "2017-07_GOOGL",
+    "2017-07_META",
+    "2017-07_MSFT",
+    "2017-07_NVDA",
+    "2017-08_AMZN",
+    "2017-08_GOOGL",
+    "2017-08_META",
+    "2017-08_MSFT",
+    "2017-08_NVDA",
+    "2017-09_AMZN",
+    "2017-09_META",
+    "2017-09_MSFT",
+    "2017-09_NVDA",
+    "2017-10_AMZN",
+    "2017-10_META",
+    "2017-10_MSFT",
+    "2017-10_NVDA",
+    "2017-11_AMZN",
+    "2017-11_META",
+    "2017-11_MSFT",
+    "2017-11_NVDA",
+    "2017-12_AMZN",
+    "2017-12_META",
+    "2017-12_MSFT",
+    "2017-12_NVDA"
+  ],
+  "input_specifications": [
+    "m2_b4_w30"
+  ],
+  "selection": "Per method/B, smallest equal-window historical normalized squared error",
+  "methods": {
+    "20": {
+      "KY": {
+        "spec": "m2_b4_w30",
+        "policy": "covariance_projection",
+        "loss": 0.32117811910593164,
+        "mean_factors": 17.058823529411764
+      },
+      "TED": {
+        "spec": "m2_b4_w30",
+        "policy": "covariance_projection",
+        "loss": 0.3459665626451822,
+        "mean_factors": 19.392156862745097
+      }
+    },
+    "40": {
+      "KY": {
+        "spec": "m2_b4_w30",
+        "policy": "covariance_projection",
+        "loss": 0.25380852633879714,
+        "mean_factors": 33.411764705882355
+      },
+      "TED": {
+        "spec": "m2_b4_w30",
+        "policy": "covariance_projection",
+        "loss": 0.2922396364259648,
+        "mean_factors": 37.94117647058823
+      }
+    },
+    "60": {
+      "KY": {
+        "spec": "m2_b4_w30",
+        "policy": "covariance_projection",
+        "loss": 0.2374672584097726,
+        "mean_factors": 47.90196078431372
+      },
+      "TED": {
+        "spec": "m2_b4_w30",
+        "policy": "covariance_projection",
+        "loss": 0.2920470871257185,
+        "mean_factors": 54.470588235294116
+      }
+    },
+    "80": {
+      "KY": {
+        "spec": "m2_b4_w30",
+        "policy": "covariance_projection",
+        "loss": 0.232141811300935,
+        "mean_factors": 60.666666666666664
+      },
+      "TED": {
+        "spec": "m2_b4_w30",
+        "policy": "covariance_projection",
+        "loss": 0.30767708550563005,
+        "mean_factors": 69.0
+      }
+    },
+    "100": {
+      "KY": {
+        "spec": "m2_b4_w30",
+        "policy": "covariance_projection",
+        "loss": 0.23222514778705106,
+        "mean_factors": 74.41176470588235
+      },
+      "TED": {
+        "spec": "m2_b4_w30",
+        "policy": "month_mean",
+        "loss": 0.3114376515267474,
+        "mean_factors": 81.15686274509804
+      }
+    },
+    "120": {
+      "KY": {
+        "spec": "m2_b4_w30",
+        "policy": "covariance_projection",
+        "loss": 0.2357382218418038,
+        "mean_factors": 84.0
+      },
+      "TED": {
+        "spec": "m2_b4_w30",
+        "policy": "month_mean",
+        "loss": 0.31008350339265706,
+        "mean_factors": 90.70588235294117
+      }
+    },
+    "150": {
+      "KY": {
+        "spec": "m2_b4_w30",
+        "policy": "covariance_projection",
+        "loss": 0.2415527610811463,
+        "mean_factors": 93.98039215686275
+      },
+      "TED": {
+        "spec": "m2_b4_w30",
+        "policy": "month_mean",
+        "loss": 0.3094784041475488,
+        "mean_factors": 101.01960784313725
+      }
+    },
+    "158": {
+      "KY": {
+        "spec": "m2_b4_w30",
+        "policy": "covariance_projection",
+        "loss": 0.2431555047583283,
+        "mean_factors": 96.23529411764706
+      },
+      "TED": {
+        "spec": "m2_b4_w30",
+        "policy": "month_mean",
+        "loss": 0.30947577918523556,
+        "mean_factors": 101.74509803921569
+      }
+    }
+  }
+}

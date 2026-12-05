@@ -1,0 +1,2171 @@
+{
+  "scope": "Data availability only: lookback30, common raw272 finite-day rules, no archive-performance filtering",
+  "by_year": {
+    "2017": 51,
+    "2018": 52,
+    "2019": 49,
+    "2020": 51
+  },
+  "units": [
+    {
+      "year": 2017,
+      "month": 1,
+      "asset": "NVDA",
+      "usable": true,
+      "reason": "",
+      "train_end": "2016-12-30",
+      "future_days": 20
+    },
+    {
+      "year": 2017,
+      "month": 1,
+      "asset": "AMZN",
+      "usable": true,
+      "reason": "",
+      "train_end": "2016-12-30",
+      "future_days": 20
+    },
+    {
+      "year": 2017,
+      "month": 1,
+      "asset": "GOOGL",
+      "usable": false,
+      "reason": "Fewer than12 available trading days in the target month",
+      "train_end": "2016-12-30",
+      "future_days": 10
+    },
+    {
+      "year": 2017,
+      "month": 1,
+      "asset": "MSFT",
+      "usable": true,
+      "reason": "",
+      "train_end": "2016-12-30",
+      "future_days": 20
+    },
+    {
+      "year": 2017,
+      "month": 1,
+      "asset": "META",
+      "usable": true,
+      "reason": "",
+      "train_end": "2016-12-30",
+      "future_days": 20
+    },
+    {
+      "year": 2017,
+      "month": 2,
+      "asset": "NVDA",
+      "usable": true,
+      "reason": "",
+      "train_end": "2017-01-31",
+      "future_days": 19
+    },
+    {
+      "year": 2017,
+      "month": 2,
+      "asset": "AMZN",
+      "usable": true,
+      "reason": "",
+      "train_end": "2017-01-31",
+      "future_days": 19
+    },
+    {
+      "year": 2017,
+      "month": 2,
+      "asset": "GOOGL",
+      "usable": false,
+      "reason": "Fewer than12 available trading days in the target month",
+      "train_end": "2017-01-30",
+      "future_days": 11
+    },
+    {
+      "year": 2017,
+      "month": 2,
+      "asset": "MSFT",
+      "usable": true,
+      "reason": "",
+      "train_end": "2017-01-31",
+      "future_days": 19
+    },
+    {
+      "year": 2017,
+      "month": 2,
+      "asset": "META",
+      "usable": true,
+      "reason": "",
+      "train_end": "2017-01-31",
+      "future_days": 19
+    },
+    {
+      "year": 2017,
+      "month": 3,
+      "asset": "NVDA",
+      "usable": true,
+      "reason": "",
+      "train_end": "2017-02-28",
+      "future_days": 23
+    },
+    {
+      "year": 2017,
+      "month": 3,
+      "asset": "AMZN",
+      "usable": true,
+      "reason": "",
+      "train_end": "2017-02-28",
+      "future_days": 23
+    },
+    {
+      "year": 2017,
+      "month": 3,
+      "asset": "GOOGL",
+      "usable": false,
+      "reason": "Training calendar lacks sufficient contiguous sessions",
+      "train_end": "2017-02-23",
+      "future_days": 13
+    },
+    {
+      "year": 2017,
+      "month": 3,
+      "asset": "MSFT",
+      "usable": true,
+      "reason": "",
+      "train_end": "2017-02-28",
+      "future_days": 23
+    },
+    {
+      "year": 2017,
+      "month": 3,
+      "asset": "META",
+      "usable": true,
+      "reason": "",
+      "train_end": "2017-02-28",
+      "future_days": 23
+    },
+    {
+      "year": 2017,
+      "month": 4,
+      "asset": "NVDA",
+      "usable": true,
+      "reason": "",
+      "train_end": "2017-03-31",
+      "future_days": 19
+    },
+    {
+      "year": 2017,
+      "month": 4,
+      "asset": "AMZN",
+      "usable": true,
+      "reason": "",
+      "train_end": "2017-03-31",
+      "future_days": 19
+    },
+    {
+      "year": 2017,
+      "month": 4,
+      "asset": "GOOGL",
+      "usable": false,
+      "reason": "Training calendar lacks sufficient contiguous sessions",
+      "train_end": "2017-03-31",
+      "future_days": 16
+    },
+    {
+      "year": 2017,
+      "month": 4,
+      "asset": "MSFT",
+      "usable": true,
+      "reason": "",
+      "train_end": "2017-03-31",
+      "future_days": 19
+    },
+    {
+      "year": 2017,
+      "month": 4,
+      "asset": "META",
+      "usable": true,
+      "reason": "",
+      "train_end": "2017-03-31",
+      "future_days": 19
+    },
+    {
+      "year": 2017,
+      "month": 5,
+      "asset": "NVDA",
+      "usable": true,
+      "reason": "",
+      "train_end": "2017-04-28",
+      "future_days": 22
+    },
+    {
+      "year": 2017,
+      "month": 5,
+      "asset": "AMZN",
+      "usable": true,
+      "reason": "",
+      "train_end": "2017-04-28",
+      "future_days": 21
+    },
+    {
+      "year": 2017,
+      "month": 5,
+      "asset": "GOOGL",
+      "usable": false,
+      "reason": "Training calendar lacks sufficient contiguous sessions",
+      "train_end": "2017-04-28",
+      "future_days": 19
+    },
+    {
+      "year": 2017,
+      "month": 5,
+      "asset": "MSFT",
+      "usable": true,
+      "reason": "",
+      "train_end": "2017-04-28",
+      "future_days": 22
+    },
+    {
+      "year": 2017,
+      "month": 5,
+      "asset": "META",
+      "usable": true,
+      "reason": "",
+      "train_end": "2017-04-28",
+      "future_days": 22
+    },
+    {
+      "year": 2017,
+      "month": 6,
+      "asset": "NVDA",
+      "usable": true,
+      "reason": "",
+      "train_end": "2017-05-31",
+      "future_days": 22
+    },
+    {
+      "year": 2017,
+      "month": 6,
+      "asset": "AMZN",
+      "usable": true,
+      "reason": "",
+      "train_end": "2017-05-31",
+      "future_days": 22
+    },
+    {
+      "year": 2017,
+      "month": 6,
+      "asset": "GOOGL",
+      "usable": true,
+      "reason": "",
+      "train_end": "2017-05-31",
+      "future_days": 20
+    },
+    {
+      "year": 2017,
+      "month": 6,
+      "asset": "MSFT",
+      "usable": true,
+      "reason": "",
+      "train_end": "2017-05-31",
+      "future_days": 22
+    },
+    {
+      "year": 2017,
+      "month": 6,
+      "asset": "META",
+      "usable": true,
+      "reason": "",
+      "train_end": "2017-05-31",
+      "future_days": 22
+    },
+    {
+      "year": 2017,
+      "month": 7,
+      "asset": "NVDA",
+      "usable": true,
+      "reason": "",
+      "train_end": "2017-06-30",
+      "future_days": 19
+    },
+    {
+      "year": 2017,
+      "month": 7,
+      "asset": "AMZN",
+      "usable": true,
+      "reason": "",
+      "train_end": "2017-06-30",
+      "future_days": 19
+    },
+    {
+      "year": 2017,
+      "month": 7,
+      "asset": "GOOGL",
+      "usable": true,
+      "reason": "",
+      "train_end": "2017-06-29",
+      "future_days": 14
+    },
+    {
+      "year": 2017,
+      "month": 7,
+      "asset": "MSFT",
+      "usable": true,
+      "reason": "",
+      "train_end": "2017-06-30",
+      "future_days": 19
+    },
+    {
+      "year": 2017,
+      "month": 7,
+      "asset": "META",
+      "usable": true,
+      "reason": "",
+      "train_end": "2017-06-30",
+      "future_days": 19
+    },
+    {
+      "year": 2017,
+      "month": 8,
+      "asset": "NVDA",
+      "usable": true,
+      "reason": "",
+      "train_end": "2017-07-31",
+      "future_days": 23
+    },
+    {
+      "year": 2017,
+      "month": 8,
+      "asset": "AMZN",
+      "usable": true,
+      "reason": "",
+      "train_end": "2017-07-31",
+      "future_days": 23
+    },
+    {
+      "year": 2017,
+      "month": 8,
+      "asset": "GOOGL",
+      "usable": true,
+      "reason": "",
+      "train_end": "2017-07-31",
+      "future_days": 13
+    },
+    {
+      "year": 2017,
+      "month": 8,
+      "asset": "MSFT",
+      "usable": true,
+      "reason": "",
+      "train_end": "2017-07-31",
+      "future_days": 23
+    },
+    {
+      "year": 2017,
+      "month": 8,
+      "asset": "META",
+      "usable": true,
+      "reason": "",
+      "train_end": "2017-07-31",
+      "future_days": 23
+    },
+    {
+      "year": 2017,
+      "month": 9,
+      "asset": "NVDA",
+      "usable": true,
+      "reason": "",
+      "train_end": "2017-08-31",
+      "future_days": 20
+    },
+    {
+      "year": 2017,
+      "month": 9,
+      "asset": "AMZN",
+      "usable": true,
+      "reason": "",
+      "train_end": "2017-08-31",
+      "future_days": 20
+    },
+    {
+      "year": 2017,
+      "month": 9,
+      "asset": "GOOGL",
+      "usable": false,
+      "reason": "Fewer than12 available trading days in the target month",
+      "train_end": "2017-08-31",
+      "future_days": 10
+    },
+    {
+      "year": 2017,
+      "month": 9,
+      "asset": "MSFT",
+      "usable": true,
+      "reason": "",
+      "train_end": "2017-08-31",
+      "future_days": 20
+    },
+    {
+      "year": 2017,
+      "month": 9,
+      "asset": "META",
+      "usable": true,
+      "reason": "",
+      "train_end": "2017-08-31",
+      "future_days": 20
+    },
+    {
+      "year": 2017,
+      "month": 10,
+      "asset": "NVDA",
+      "usable": true,
+      "reason": "",
+      "train_end": "2017-09-29",
+      "future_days": 22
+    },
+    {
+      "year": 2017,
+      "month": 10,
+      "asset": "AMZN",
+      "usable": true,
+      "reason": "",
+      "train_end": "2017-09-29",
+      "future_days": 22
+    },
+    {
+      "year": 2017,
+      "month": 10,
+      "asset": "GOOGL",
+      "usable": false,
+      "reason": "Training calendar lacks sufficient contiguous sessions",
+      "train_end": "2017-09-28",
+      "future_days": 14
+    },
+    {
+      "year": 2017,
+      "month": 10,
+      "asset": "MSFT",
+      "usable": true,
+      "reason": "",
+      "train_end": "2017-09-29",
+      "future_days": 22
+    },
+    {
+      "year": 2017,
+      "month": 10,
+      "asset": "META",
+      "usable": true,
+      "reason": "",
+      "train_end": "2017-09-29",
+      "future_days": 22
+    },
+    {
+      "year": 2017,
+      "month": 11,
+      "asset": "NVDA",
+      "usable": true,
+      "reason": "",
+      "train_end": "2017-10-31",
+      "future_days": 20
+    },
+    {
+      "year": 2017,
+      "month": 11,
+      "asset": "AMZN",
+      "usable": true,
+      "reason": "",
+      "train_end": "2017-10-31",
+      "future_days": 20
+    },
+    {
+      "year": 2017,
+      "month": 11,
+      "asset": "GOOGL",
+      "usable": false,
+      "reason": "Fewer than12 available trading days in the target month",
+      "train_end": "2017-10-31",
+      "future_days": 6
+    },
+    {
+      "year": 2017,
+      "month": 11,
+      "asset": "MSFT",
+      "usable": true,
+      "reason": "",
+      "train_end": "2017-10-31",
+      "future_days": 20
+    },
+    {
+      "year": 2017,
+      "month": 11,
+      "asset": "META",
+      "usable": true,
+      "reason": "",
+      "train_end": "2017-10-31",
+      "future_days": 20
+    },
+    {
+      "year": 2017,
+      "month": 12,
+      "asset": "NVDA",
+      "usable": true,
+      "reason": "",
+      "train_end": "2017-11-30",
+      "future_days": 20
+    },
+    {
+      "year": 2017,
+      "month": 12,
+      "asset": "AMZN",
+      "usable": true,
+      "reason": "",
+      "train_end": "2017-11-30",
+      "future_days": 19
+    },
+    {
+      "year": 2017,
+      "month": 12,
+      "asset": "GOOGL",
+      "usable": false,
+      "reason": "Training calendar lacks sufficient contiguous sessions",
+      "train_end": "2017-11-30",
+      "future_days": 12
+    },
+    {
+      "year": 2017,
+      "month": 12,
+      "asset": "MSFT",
+      "usable": true,
+      "reason": "",
+      "train_end": "2017-11-30",
+      "future_days": 20
+    },
+    {
+      "year": 2017,
+      "month": 12,
+      "asset": "META",
+      "usable": true,
+      "reason": "",
+      "train_end": "2017-11-30",
+      "future_days": 20
+    },
+    {
+      "year": 2018,
+      "month": 1,
+      "asset": "NVDA",
+      "usable": true,
+      "reason": "",
+      "train_end": "2017-12-29",
+      "future_days": 21
+    },
+    {
+      "year": 2018,
+      "month": 1,
+      "asset": "AMZN",
+      "usable": true,
+      "reason": "",
+      "train_end": "2017-12-29",
+      "future_days": 21
+    },
+    {
+      "year": 2018,
+      "month": 1,
+      "asset": "GOOGL",
+      "usable": false,
+      "reason": "Training calendar lacks sufficient contiguous sessions",
+      "train_end": "2017-12-21",
+      "future_days": 12
+    },
+    {
+      "year": 2018,
+      "month": 1,
+      "asset": "MSFT",
+      "usable": true,
+      "reason": "",
+      "train_end": "2017-12-29",
+      "future_days": 21
+    },
+    {
+      "year": 2018,
+      "month": 1,
+      "asset": "META",
+      "usable": true,
+      "reason": "",
+      "train_end": "2017-12-29",
+      "future_days": 21
+    },
+    {
+      "year": 2018,
+      "month": 2,
+      "asset": "NVDA",
+      "usable": true,
+      "reason": "",
+      "train_end": "2018-01-31",
+      "future_days": 19
+    },
+    {
+      "year": 2018,
+      "month": 2,
+      "asset": "AMZN",
+      "usable": true,
+      "reason": "",
+      "train_end": "2018-01-31",
+      "future_days": 19
+    },
+    {
+      "year": 2018,
+      "month": 2,
+      "asset": "GOOGL",
+      "usable": false,
+      "reason": "Training calendar lacks sufficient contiguous sessions",
+      "train_end": "2018-01-31",
+      "future_days": 17
+    },
+    {
+      "year": 2018,
+      "month": 2,
+      "asset": "MSFT",
+      "usable": true,
+      "reason": "",
+      "train_end": "2018-01-31",
+      "future_days": 19
+    },
+    {
+      "year": 2018,
+      "month": 2,
+      "asset": "META",
+      "usable": true,
+      "reason": "",
+      "train_end": "2018-01-31",
+      "future_days": 19
+    },
+    {
+      "year": 2018,
+      "month": 3,
+      "asset": "NVDA",
+      "usable": true,
+      "reason": "",
+      "train_end": "2018-02-28",
+      "future_days": 21
+    },
+    {
+      "year": 2018,
+      "month": 3,
+      "asset": "AMZN",
+      "usable": true,
+      "reason": "",
+      "train_end": "2018-02-28",
+      "future_days": 21
+    },
+    {
+      "year": 2018,
+      "month": 3,
+      "asset": "GOOGL",
+      "usable": false,
+      "reason": "Training calendar lacks sufficient contiguous sessions",
+      "train_end": "2018-02-28",
+      "future_days": 18
+    },
+    {
+      "year": 2018,
+      "month": 3,
+      "asset": "MSFT",
+      "usable": true,
+      "reason": "",
+      "train_end": "2018-02-28",
+      "future_days": 21
+    },
+    {
+      "year": 2018,
+      "month": 3,
+      "asset": "META",
+      "usable": true,
+      "reason": "",
+      "train_end": "2018-02-28",
+      "future_days": 21
+    },
+    {
+      "year": 2018,
+      "month": 4,
+      "asset": "NVDA",
+      "usable": true,
+      "reason": "",
+      "train_end": "2018-03-29",
+      "future_days": 21
+    },
+    {
+      "year": 2018,
+      "month": 4,
+      "asset": "AMZN",
+      "usable": true,
+      "reason": "",
+      "train_end": "2018-03-29",
+      "future_days": 21
+    },
+    {
+      "year": 2018,
+      "month": 4,
+      "asset": "GOOGL",
+      "usable": true,
+      "reason": "",
+      "train_end": "2018-03-29",
+      "future_days": 18
+    },
+    {
+      "year": 2018,
+      "month": 4,
+      "asset": "MSFT",
+      "usable": true,
+      "reason": "",
+      "train_end": "2018-03-29",
+      "future_days": 21
+    },
+    {
+      "year": 2018,
+      "month": 4,
+      "asset": "META",
+      "usable": true,
+      "reason": "",
+      "train_end": "2018-03-29",
+      "future_days": 21
+    },
+    {
+      "year": 2018,
+      "month": 5,
+      "asset": "NVDA",
+      "usable": true,
+      "reason": "",
+      "train_end": "2018-04-30",
+      "future_days": 22
+    },
+    {
+      "year": 2018,
+      "month": 5,
+      "asset": "AMZN",
+      "usable": true,
+      "reason": "",
+      "train_end": "2018-04-30",
+      "future_days": 22
+    },
+    {
+      "year": 2018,
+      "month": 5,
+      "asset": "GOOGL",
+      "usable": true,
+      "reason": "",
+      "train_end": "2018-04-30",
+      "future_days": 12
+    },
+    {
+      "year": 2018,
+      "month": 5,
+      "asset": "MSFT",
+      "usable": true,
+      "reason": "",
+      "train_end": "2018-04-30",
+      "future_days": 22
+    },
+    {
+      "year": 2018,
+      "month": 5,
+      "asset": "META",
+      "usable": true,
+      "reason": "",
+      "train_end": "2018-04-30",
+      "future_days": 22
+    },
+    {
+      "year": 2018,
+      "month": 6,
+      "asset": "NVDA",
+      "usable": true,
+      "reason": "",
+      "train_end": "2018-05-31",
+      "future_days": 21
+    },
+    {
+      "year": 2018,
+      "month": 6,
+      "asset": "AMZN",
+      "usable": true,
+      "reason": "",
+      "train_end": "2018-05-31",
+      "future_days": 21
+    },
+    {
+      "year": 2018,
+      "month": 6,
+      "asset": "GOOGL",
+      "usable": false,
+      "reason": "Training calendar lacks sufficient contiguous sessions",
+      "train_end": "2018-05-31",
+      "future_days": 13
+    },
+    {
+      "year": 2018,
+      "month": 6,
+      "asset": "MSFT",
+      "usable": true,
+      "reason": "",
+      "train_end": "2018-05-31",
+      "future_days": 21
+    },
+    {
+      "year": 2018,
+      "month": 6,
+      "asset": "META",
+      "usable": true,
+      "reason": "",
+      "train_end": "2018-05-31",
+      "future_days": 21
+    },
+    {
+      "year": 2018,
+      "month": 7,
+      "asset": "NVDA",
+      "usable": true,
+      "reason": "",
+      "train_end": "2018-06-29",
+      "future_days": 20
+    },
+    {
+      "year": 2018,
+      "month": 7,
+      "asset": "AMZN",
+      "usable": true,
+      "reason": "",
+      "train_end": "2018-06-29",
+      "future_days": 20
+    },
+    {
+      "year": 2018,
+      "month": 7,
+      "asset": "GOOGL",
+      "usable": false,
+      "reason": "Training calendar lacks sufficient contiguous sessions",
+      "train_end": "2018-06-29",
+      "future_days": 14
+    },
+    {
+      "year": 2018,
+      "month": 7,
+      "asset": "MSFT",
+      "usable": true,
+      "reason": "",
+      "train_end": "2018-06-29",
+      "future_days": 20
+    },
+    {
+      "year": 2018,
+      "month": 7,
+      "asset": "META",
+      "usable": true,
+      "reason": "",
+      "train_end": "2018-06-29",
+      "future_days": 20
+    },
+    {
+      "year": 2018,
+      "month": 8,
+      "asset": "NVDA",
+      "usable": true,
+      "reason": "",
+      "train_end": "2018-07-31",
+      "future_days": 23
+    },
+    {
+      "year": 2018,
+      "month": 8,
+      "asset": "AMZN",
+      "usable": true,
+      "reason": "",
+      "train_end": "2018-07-31",
+      "future_days": 23
+    },
+    {
+      "year": 2018,
+      "month": 8,
+      "asset": "GOOGL",
+      "usable": false,
+      "reason": "Training calendar lacks sufficient contiguous sessions",
+      "train_end": "2018-07-30",
+      "future_days": 13
+    },
+    {
+      "year": 2018,
+      "month": 8,
+      "asset": "MSFT",
+      "usable": true,
+      "reason": "",
+      "train_end": "2018-07-31",
+      "future_days": 23
+    },
+    {
+      "year": 2018,
+      "month": 8,
+      "asset": "META",
+      "usable": true,
+      "reason": "",
+      "train_end": "2018-07-31",
+      "future_days": 23
+    },
+    {
+      "year": 2018,
+      "month": 9,
+      "asset": "NVDA",
+      "usable": true,
+      "reason": "",
+      "train_end": "2018-08-31",
+      "future_days": 19
+    },
+    {
+      "year": 2018,
+      "month": 9,
+      "asset": "AMZN",
+      "usable": true,
+      "reason": "",
+      "train_end": "2018-08-31",
+      "future_days": 19
+    },
+    {
+      "year": 2018,
+      "month": 9,
+      "asset": "GOOGL",
+      "usable": false,
+      "reason": "Training calendar lacks sufficient contiguous sessions",
+      "train_end": "2018-08-31",
+      "future_days": 16
+    },
+    {
+      "year": 2018,
+      "month": 9,
+      "asset": "MSFT",
+      "usable": true,
+      "reason": "",
+      "train_end": "2018-08-31",
+      "future_days": 19
+    },
+    {
+      "year": 2018,
+      "month": 9,
+      "asset": "META",
+      "usable": true,
+      "reason": "",
+      "train_end": "2018-08-31",
+      "future_days": 19
+    },
+    {
+      "year": 2018,
+      "month": 10,
+      "asset": "NVDA",
+      "usable": true,
+      "reason": "",
+      "train_end": "2018-09-28",
+      "future_days": 23
+    },
+    {
+      "year": 2018,
+      "month": 10,
+      "asset": "AMZN",
+      "usable": true,
+      "reason": "",
+      "train_end": "2018-09-28",
+      "future_days": 23
+    },
+    {
+      "year": 2018,
+      "month": 10,
+      "asset": "GOOGL",
+      "usable": false,
+      "reason": "Training calendar lacks sufficient contiguous sessions",
+      "train_end": "2018-09-28",
+      "future_days": 22
+    },
+    {
+      "year": 2018,
+      "month": 10,
+      "asset": "MSFT",
+      "usable": true,
+      "reason": "",
+      "train_end": "2018-09-28",
+      "future_days": 23
+    },
+    {
+      "year": 2018,
+      "month": 10,
+      "asset": "META",
+      "usable": true,
+      "reason": "",
+      "train_end": "2018-09-28",
+      "future_days": 23
+    },
+    {
+      "year": 2018,
+      "month": 11,
+      "asset": "NVDA",
+      "usable": true,
+      "reason": "",
+      "train_end": "2018-10-31",
+      "future_days": 20
+    },
+    {
+      "year": 2018,
+      "month": 11,
+      "asset": "AMZN",
+      "usable": true,
+      "reason": "",
+      "train_end": "2018-10-31",
+      "future_days": 20
+    },
+    {
+      "year": 2018,
+      "month": 11,
+      "asset": "GOOGL",
+      "usable": true,
+      "reason": "",
+      "train_end": "2018-10-31",
+      "future_days": 17
+    },
+    {
+      "year": 2018,
+      "month": 11,
+      "asset": "MSFT",
+      "usable": true,
+      "reason": "",
+      "train_end": "2018-10-31",
+      "future_days": 20
+    },
+    {
+      "year": 2018,
+      "month": 11,
+      "asset": "META",
+      "usable": true,
+      "reason": "",
+      "train_end": "2018-10-31",
+      "future_days": 20
+    },
+    {
+      "year": 2018,
+      "month": 12,
+      "asset": "NVDA",
+      "usable": true,
+      "reason": "",
+      "train_end": "2018-11-30",
+      "future_days": 18
+    },
+    {
+      "year": 2018,
+      "month": 12,
+      "asset": "AMZN",
+      "usable": true,
+      "reason": "",
+      "train_end": "2018-11-30",
+      "future_days": 18
+    },
+    {
+      "year": 2018,
+      "month": 12,
+      "asset": "GOOGL",
+      "usable": true,
+      "reason": "",
+      "train_end": "2018-11-30",
+      "future_days": 18
+    },
+    {
+      "year": 2018,
+      "month": 12,
+      "asset": "MSFT",
+      "usable": true,
+      "reason": "",
+      "train_end": "2018-11-30",
+      "future_days": 18
+    },
+    {
+      "year": 2018,
+      "month": 12,
+      "asset": "META",
+      "usable": true,
+      "reason": "",
+      "train_end": "2018-11-30",
+      "future_days": 18
+    },
+    {
+      "year": 2019,
+      "month": 1,
+      "asset": "NVDA",
+      "usable": true,
+      "reason": "",
+      "train_end": "2018-12-31",
+      "future_days": 21
+    },
+    {
+      "year": 2019,
+      "month": 1,
+      "asset": "AMZN",
+      "usable": true,
+      "reason": "",
+      "train_end": "2018-12-31",
+      "future_days": 21
+    },
+    {
+      "year": 2019,
+      "month": 1,
+      "asset": "GOOGL",
+      "usable": true,
+      "reason": "",
+      "train_end": "2018-12-31",
+      "future_days": 19
+    },
+    {
+      "year": 2019,
+      "month": 1,
+      "asset": "MSFT",
+      "usable": true,
+      "reason": "",
+      "train_end": "2018-12-31",
+      "future_days": 21
+    },
+    {
+      "year": 2019,
+      "month": 1,
+      "asset": "META",
+      "usable": true,
+      "reason": "",
+      "train_end": "2018-12-31",
+      "future_days": 21
+    },
+    {
+      "year": 2019,
+      "month": 2,
+      "asset": "NVDA",
+      "usable": true,
+      "reason": "",
+      "train_end": "2019-01-31",
+      "future_days": 19
+    },
+    {
+      "year": 2019,
+      "month": 2,
+      "asset": "AMZN",
+      "usable": true,
+      "reason": "",
+      "train_end": "2019-01-31",
+      "future_days": 19
+    },
+    {
+      "year": 2019,
+      "month": 2,
+      "asset": "GOOGL",
+      "usable": false,
+      "reason": "Fewer than12 available trading days in the target month",
+      "train_end": "2019-01-31",
+      "future_days": 10
+    },
+    {
+      "year": 2019,
+      "month": 2,
+      "asset": "MSFT",
+      "usable": true,
+      "reason": "",
+      "train_end": "2019-01-31",
+      "future_days": 19
+    },
+    {
+      "year": 2019,
+      "month": 2,
+      "asset": "META",
+      "usable": true,
+      "reason": "",
+      "train_end": "2019-01-31",
+      "future_days": 19
+    },
+    {
+      "year": 2019,
+      "month": 3,
+      "asset": "NVDA",
+      "usable": true,
+      "reason": "",
+      "train_end": "2019-02-28",
+      "future_days": 21
+    },
+    {
+      "year": 2019,
+      "month": 3,
+      "asset": "AMZN",
+      "usable": true,
+      "reason": "",
+      "train_end": "2019-02-28",
+      "future_days": 21
+    },
+    {
+      "year": 2019,
+      "month": 3,
+      "asset": "GOOGL",
+      "usable": false,
+      "reason": "Training calendar lacks sufficient contiguous sessions",
+      "train_end": "2019-02-28",
+      "future_days": 18
+    },
+    {
+      "year": 2019,
+      "month": 3,
+      "asset": "MSFT",
+      "usable": true,
+      "reason": "",
+      "train_end": "2019-02-28",
+      "future_days": 21
+    },
+    {
+      "year": 2019,
+      "month": 3,
+      "asset": "META",
+      "usable": true,
+      "reason": "",
+      "train_end": "2019-02-28",
+      "future_days": 21
+    },
+    {
+      "year": 2019,
+      "month": 4,
+      "asset": "NVDA",
+      "usable": true,
+      "reason": "",
+      "train_end": "2019-03-29",
+      "future_days": 21
+    },
+    {
+      "year": 2019,
+      "month": 4,
+      "asset": "AMZN",
+      "usable": true,
+      "reason": "",
+      "train_end": "2019-03-29",
+      "future_days": 21
+    },
+    {
+      "year": 2019,
+      "month": 4,
+      "asset": "GOOGL",
+      "usable": false,
+      "reason": "Fewer than12 available trading days in the target month",
+      "train_end": "2019-03-28",
+      "future_days": 7
+    },
+    {
+      "year": 2019,
+      "month": 4,
+      "asset": "MSFT",
+      "usable": true,
+      "reason": "",
+      "train_end": "2019-03-29",
+      "future_days": 21
+    },
+    {
+      "year": 2019,
+      "month": 4,
+      "asset": "META",
+      "usable": true,
+      "reason": "",
+      "train_end": "2019-03-29",
+      "future_days": 21
+    },
+    {
+      "year": 2019,
+      "month": 5,
+      "asset": "NVDA",
+      "usable": true,
+      "reason": "",
+      "train_end": "2019-04-30",
+      "future_days": 22
+    },
+    {
+      "year": 2019,
+      "month": 5,
+      "asset": "AMZN",
+      "usable": true,
+      "reason": "",
+      "train_end": "2019-04-30",
+      "future_days": 21
+    },
+    {
+      "year": 2019,
+      "month": 5,
+      "asset": "GOOGL",
+      "usable": false,
+      "reason": "Training calendar lacks sufficient contiguous sessions",
+      "train_end": "2019-04-30",
+      "future_days": 14
+    },
+    {
+      "year": 2019,
+      "month": 5,
+      "asset": "MSFT",
+      "usable": true,
+      "reason": "",
+      "train_end": "2019-04-30",
+      "future_days": 22
+    },
+    {
+      "year": 2019,
+      "month": 5,
+      "asset": "META",
+      "usable": true,
+      "reason": "",
+      "train_end": "2019-04-30",
+      "future_days": 22
+    },
+    {
+      "year": 2019,
+      "month": 6,
+      "asset": "NVDA",
+      "usable": true,
+      "reason": "",
+      "train_end": "2019-05-31",
+      "future_days": 20
+    },
+    {
+      "year": 2019,
+      "month": 6,
+      "asset": "AMZN",
+      "usable": true,
+      "reason": "",
+      "train_end": "2019-05-31",
+      "future_days": 20
+    },
+    {
+      "year": 2019,
+      "month": 6,
+      "asset": "GOOGL",
+      "usable": false,
+      "reason": "Training calendar lacks sufficient contiguous sessions",
+      "train_end": "2019-05-31",
+      "future_days": 13
+    },
+    {
+      "year": 2019,
+      "month": 6,
+      "asset": "MSFT",
+      "usable": true,
+      "reason": "",
+      "train_end": "2019-05-31",
+      "future_days": 20
+    },
+    {
+      "year": 2019,
+      "month": 6,
+      "asset": "META",
+      "usable": true,
+      "reason": "",
+      "train_end": "2019-05-31",
+      "future_days": 20
+    },
+    {
+      "year": 2019,
+      "month": 7,
+      "asset": "NVDA",
+      "usable": true,
+      "reason": "",
+      "train_end": "2019-06-28",
+      "future_days": 21
+    },
+    {
+      "year": 2019,
+      "month": 7,
+      "asset": "AMZN",
+      "usable": true,
+      "reason": "",
+      "train_end": "2019-06-28",
+      "future_days": 21
+    },
+    {
+      "year": 2019,
+      "month": 7,
+      "asset": "GOOGL",
+      "usable": false,
+      "reason": "Fewer than12 available trading days in the target month",
+      "train_end": "2019-06-28",
+      "future_days": 9
+    },
+    {
+      "year": 2019,
+      "month": 7,
+      "asset": "MSFT",
+      "usable": true,
+      "reason": "",
+      "train_end": "2019-06-28",
+      "future_days": 21
+    },
+    {
+      "year": 2019,
+      "month": 7,
+      "asset": "META",
+      "usable": true,
+      "reason": "",
+      "train_end": "2019-06-28",
+      "future_days": 21
+    },
+    {
+      "year": 2019,
+      "month": 8,
+      "asset": "NVDA",
+      "usable": true,
+      "reason": "",
+      "train_end": "2019-07-31",
+      "future_days": 22
+    },
+    {
+      "year": 2019,
+      "month": 8,
+      "asset": "AMZN",
+      "usable": true,
+      "reason": "",
+      "train_end": "2019-07-31",
+      "future_days": 22
+    },
+    {
+      "year": 2019,
+      "month": 8,
+      "asset": "GOOGL",
+      "usable": false,
+      "reason": "Fewer than12 available trading days in the target month",
+      "train_end": "2019-07-30",
+      "future_days": 9
+    },
+    {
+      "year": 2019,
+      "month": 8,
+      "asset": "MSFT",
+      "usable": true,
+      "reason": "",
+      "train_end": "2019-07-31",
+      "future_days": 22
+    },
+    {
+      "year": 2019,
+      "month": 8,
+      "asset": "META",
+      "usable": true,
+      "reason": "",
+      "train_end": "2019-07-31",
+      "future_days": 22
+    },
+    {
+      "year": 2019,
+      "month": 9,
+      "asset": "NVDA",
+      "usable": true,
+      "reason": "",
+      "train_end": "2019-08-30",
+      "future_days": 20
+    },
+    {
+      "year": 2019,
+      "month": 9,
+      "asset": "AMZN",
+      "usable": true,
+      "reason": "",
+      "train_end": "2019-08-30",
+      "future_days": 20
+    },
+    {
+      "year": 2019,
+      "month": 9,
+      "asset": "GOOGL",
+      "usable": false,
+      "reason": "Fewer than12 available trading days in the target month",
+      "train_end": "2019-08-23",
+      "future_days": 11
+    },
+    {
+      "year": 2019,
+      "month": 9,
+      "asset": "MSFT",
+      "usable": true,
+      "reason": "",
+      "train_end": "2019-08-30",
+      "future_days": 20
+    },
+    {
+      "year": 2019,
+      "month": 9,
+      "asset": "META",
+      "usable": true,
+      "reason": "",
+      "train_end": "2019-08-30",
+      "future_days": 20
+    },
+    {
+      "year": 2019,
+      "month": 10,
+      "asset": "NVDA",
+      "usable": true,
+      "reason": "",
+      "train_end": "2019-09-30",
+      "future_days": 23
+    },
+    {
+      "year": 2019,
+      "month": 10,
+      "asset": "AMZN",
+      "usable": true,
+      "reason": "",
+      "train_end": "2019-09-30",
+      "future_days": 23
+    },
+    {
+      "year": 2019,
+      "month": 10,
+      "asset": "GOOGL",
+      "usable": false,
+      "reason": "Fewer than12 available trading days in the target month",
+      "train_end": "2019-09-30",
+      "future_days": 8
+    },
+    {
+      "year": 2019,
+      "month": 10,
+      "asset": "MSFT",
+      "usable": true,
+      "reason": "",
+      "train_end": "2019-09-30",
+      "future_days": 23
+    },
+    {
+      "year": 2019,
+      "month": 10,
+      "asset": "META",
+      "usable": true,
+      "reason": "",
+      "train_end": "2019-09-30",
+      "future_days": 23
+    },
+    {
+      "year": 2019,
+      "month": 11,
+      "asset": "NVDA",
+      "usable": true,
+      "reason": "",
+      "train_end": "2019-10-31",
+      "future_days": 19
+    },
+    {
+      "year": 2019,
+      "month": 11,
+      "asset": "AMZN",
+      "usable": true,
+      "reason": "",
+      "train_end": "2019-10-31",
+      "future_days": 17
+    },
+    {
+      "year": 2019,
+      "month": 11,
+      "asset": "GOOGL",
+      "usable": false,
+      "reason": "Fewer than12 available trading days in the target month",
+      "train_end": "2019-10-30",
+      "future_days": 5
+    },
+    {
+      "year": 2019,
+      "month": 11,
+      "asset": "MSFT",
+      "usable": true,
+      "reason": "",
+      "train_end": "2019-10-31",
+      "future_days": 19
+    },
+    {
+      "year": 2019,
+      "month": 11,
+      "asset": "META",
+      "usable": true,
+      "reason": "",
+      "train_end": "2019-10-31",
+      "future_days": 19
+    },
+    {
+      "year": 2019,
+      "month": 12,
+      "asset": "NVDA",
+      "usable": true,
+      "reason": "",
+      "train_end": "2019-11-27",
+      "future_days": 20
+    },
+    {
+      "year": 2019,
+      "month": 12,
+      "asset": "AMZN",
+      "usable": true,
+      "reason": "",
+      "train_end": "2019-11-27",
+      "future_days": 19
+    },
+    {
+      "year": 2019,
+      "month": 12,
+      "asset": "GOOGL",
+      "usable": false,
+      "reason": "Fewer than12 available trading days in the target month",
+      "train_end": "2019-11-21",
+      "future_days": 5
+    },
+    {
+      "year": 2019,
+      "month": 12,
+      "asset": "MSFT",
+      "usable": true,
+      "reason": "",
+      "train_end": "2019-11-27",
+      "future_days": 20
+    },
+    {
+      "year": 2019,
+      "month": 12,
+      "asset": "META",
+      "usable": true,
+      "reason": "",
+      "train_end": "2019-11-27",
+      "future_days": 20
+    },
+    {
+      "year": 2020,
+      "month": 1,
+      "asset": "NVDA",
+      "usable": true,
+      "reason": "",
+      "train_end": "2019-12-31",
+      "future_days": 21
+    },
+    {
+      "year": 2020,
+      "month": 1,
+      "asset": "AMZN",
+      "usable": true,
+      "reason": "",
+      "train_end": "2019-12-31",
+      "future_days": 20
+    },
+    {
+      "year": 2020,
+      "month": 1,
+      "asset": "GOOGL",
+      "usable": false,
+      "reason": "Training calendar lacks sufficient contiguous sessions",
+      "train_end": "2019-12-20",
+      "future_days": 15
+    },
+    {
+      "year": 2020,
+      "month": 1,
+      "asset": "MSFT",
+      "usable": true,
+      "reason": "",
+      "train_end": "2019-12-31",
+      "future_days": 21
+    },
+    {
+      "year": 2020,
+      "month": 1,
+      "asset": "META",
+      "usable": true,
+      "reason": "",
+      "train_end": "2019-12-31",
+      "future_days": 21
+    },
+    {
+      "year": 2020,
+      "month": 2,
+      "asset": "NVDA",
+      "usable": true,
+      "reason": "",
+      "train_end": "2020-01-31",
+      "future_days": 19
+    },
+    {
+      "year": 2020,
+      "month": 2,
+      "asset": "AMZN",
+      "usable": true,
+      "reason": "",
+      "train_end": "2020-01-31",
+      "future_days": 19
+    },
+    {
+      "year": 2020,
+      "month": 2,
+      "asset": "GOOGL",
+      "usable": false,
+      "reason": "Training calendar lacks sufficient contiguous sessions",
+      "train_end": "2020-01-31",
+      "future_days": 12
+    },
+    {
+      "year": 2020,
+      "month": 2,
+      "asset": "MSFT",
+      "usable": true,
+      "reason": "",
+      "train_end": "2020-01-31",
+      "future_days": 19
+    },
+    {
+      "year": 2020,
+      "month": 2,
+      "asset": "META",
+      "usable": true,
+      "reason": "",
+      "train_end": "2020-01-31",
+      "future_days": 19
+    },
+    {
+      "year": 2020,
+      "month": 3,
+      "asset": "NVDA",
+      "usable": true,
+      "reason": "",
+      "train_end": "2020-02-28",
+      "future_days": 18
+    },
+    {
+      "year": 2020,
+      "month": 3,
+      "asset": "AMZN",
+      "usable": true,
+      "reason": "",
+      "train_end": "2020-02-28",
+      "future_days": 18
+    },
+    {
+      "year": 2020,
+      "month": 3,
+      "asset": "GOOGL",
+      "usable": false,
+      "reason": "Training calendar lacks sufficient contiguous sessions",
+      "train_end": "2020-02-28",
+      "future_days": 18
+    },
+    {
+      "year": 2020,
+      "month": 3,
+      "asset": "MSFT",
+      "usable": true,
+      "reason": "",
+      "train_end": "2020-02-28",
+      "future_days": 18
+    },
+    {
+      "year": 2020,
+      "month": 3,
+      "asset": "META",
+      "usable": true,
+      "reason": "",
+      "train_end": "2020-02-28",
+      "future_days": 18
+    },
+    {
+      "year": 2020,
+      "month": 4,
+      "asset": "NVDA",
+      "usable": true,
+      "reason": "",
+      "train_end": "2020-03-31",
+      "future_days": 21
+    },
+    {
+      "year": 2020,
+      "month": 4,
+      "asset": "AMZN",
+      "usable": true,
+      "reason": "",
+      "train_end": "2020-03-31",
+      "future_days": 21
+    },
+    {
+      "year": 2020,
+      "month": 4,
+      "asset": "GOOGL",
+      "usable": true,
+      "reason": "",
+      "train_end": "2020-03-31",
+      "future_days": 21
+    },
+    {
+      "year": 2020,
+      "month": 4,
+      "asset": "MSFT",
+      "usable": true,
+      "reason": "",
+      "train_end": "2020-03-31",
+      "future_days": 21
+    },
+    {
+      "year": 2020,
+      "month": 4,
+      "asset": "META",
+      "usable": true,
+      "reason": "",
+      "train_end": "2020-03-31",
+      "future_days": 21
+    },
+    {
+      "year": 2020,
+      "month": 5,
+      "asset": "NVDA",
+      "usable": true,
+      "reason": "",
+      "train_end": "2020-04-30",
+      "future_days": 20
+    },
+    {
+      "year": 2020,
+      "month": 5,
+      "asset": "AMZN",
+      "usable": true,
+      "reason": "",
+      "train_end": "2020-04-30",
+      "future_days": 20
+    },
+    {
+      "year": 2020,
+      "month": 5,
+      "asset": "GOOGL",
+      "usable": true,
+      "reason": "",
+      "train_end": "2020-04-30",
+      "future_days": 18
+    },
+    {
+      "year": 2020,
+      "month": 5,
+      "asset": "MSFT",
+      "usable": true,
+      "reason": "",
+      "train_end": "2020-04-30",
+      "future_days": 20
+    },
+    {
+      "year": 2020,
+      "month": 5,
+      "asset": "META",
+      "usable": true,
+      "reason": "",
+      "train_end": "2020-04-30",
+      "future_days": 20
+    },
+    {
+      "year": 2020,
+      "month": 6,
+      "asset": "NVDA",
+      "usable": true,
+      "reason": "",
+      "train_end": "2020-05-29",
+      "future_days": 22
+    },
+    {
+      "year": 2020,
+      "month": 6,
+      "asset": "AMZN",
+      "usable": true,
+      "reason": "",
+      "train_end": "2020-05-29",
+      "future_days": 22
+    },
+    {
+      "year": 2020,
+      "month": 6,
+      "asset": "GOOGL",
+      "usable": true,
+      "reason": "",
+      "train_end": "2020-05-29",
+      "future_days": 13
+    },
+    {
+      "year": 2020,
+      "month": 6,
+      "asset": "MSFT",
+      "usable": true,
+      "reason": "",
+      "train_end": "2020-05-29",
+      "future_days": 22
+    },
+    {
+      "year": 2020,
+      "month": 6,
+      "asset": "META",
+      "usable": true,
+      "reason": "",
+      "train_end": "2020-05-29",
+      "future_days": 22
+    },
+    {
+      "year": 2020,
+      "month": 7,
+      "asset": "NVDA",
+      "usable": true,
+      "reason": "",
+      "train_end": "2020-06-30",
+      "future_days": 22
+    },
+    {
+      "year": 2020,
+      "month": 7,
+      "asset": "AMZN",
+      "usable": true,
+      "reason": "",
+      "train_end": "2020-06-30",
+      "future_days": 22
+    },
+    {
+      "year": 2020,
+      "month": 7,
+      "asset": "GOOGL",
+      "usable": false,
+      "reason": "Training calendar lacks sufficient contiguous sessions",
+      "train_end": "2020-06-30",
+      "future_days": 15
+    },
+    {
+      "year": 2020,
+      "month": 7,
+      "asset": "MSFT",
+      "usable": true,
+      "reason": "",
+      "train_end": "2020-06-30",
+      "future_days": 22
+    },
+    {
+      "year": 2020,
+      "month": 7,
+      "asset": "META",
+      "usable": true,
+      "reason": "",
+      "train_end": "2020-06-30",
+      "future_days": 22
+    },
+    {
+      "year": 2020,
+      "month": 8,
+      "asset": "NVDA",
+      "usable": true,
+      "reason": "",
+      "train_end": "2020-07-31",
+      "future_days": 21
+    },
+    {
+      "year": 2020,
+      "month": 8,
+      "asset": "AMZN",
+      "usable": true,
+      "reason": "",
+      "train_end": "2020-07-31",
+      "future_days": 21
+    },
+    {
+      "year": 2020,
+      "month": 8,
+      "asset": "GOOGL",
+      "usable": false,
+      "reason": "Fewer than12 available trading days in the target month",
+      "train_end": "2020-07-31",
+      "future_days": 10
+    },
+    {
+      "year": 2020,
+      "month": 8,
+      "asset": "MSFT",
+      "usable": true,
+      "reason": "",
+      "train_end": "2020-07-31",
+      "future_days": 21
+    },
+    {
+      "year": 2020,
+      "month": 8,
+      "asset": "META",
+      "usable": true,
+      "reason": "",
+      "train_end": "2020-07-31",
+      "future_days": 21
+    },
+    {
+      "year": 2020,
+      "month": 9,
+      "asset": "NVDA",
+      "usable": true,
+      "reason": "",
+      "train_end": "2020-08-31",
+      "future_days": 21
+    },
+    {
+      "year": 2020,
+      "month": 9,
+      "asset": "AMZN",
+      "usable": true,
+      "reason": "",
+      "train_end": "2020-08-31",
+      "future_days": 21
+    },
+    {
+      "year": 2020,
+      "month": 9,
+      "asset": "GOOGL",
+      "usable": false,
+      "reason": "Training calendar lacks sufficient contiguous sessions",
+      "train_end": "2020-08-27",
+      "future_days": 16
+    },
+    {
+      "year": 2020,
+      "month": 9,
+      "asset": "MSFT",
+      "usable": true,
+      "reason": "",
+      "train_end": "2020-08-31",
+      "future_days": 21
+    },
+    {
+      "year": 2020,
+      "month": 9,
+      "asset": "META",
+      "usable": true,
+      "reason": "",
+      "train_end": "2020-08-31",
+      "future_days": 21
+    },
+    {
+      "year": 2020,
+      "month": 10,
+      "asset": "NVDA",
+      "usable": true,
+      "reason": "",
+      "train_end": "2020-09-30",
+      "future_days": 22
+    },
+    {
+      "year": 2020,
+      "month": 10,
+      "asset": "AMZN",
+      "usable": true,
+      "reason": "",
+      "train_end": "2020-09-30",
+      "future_days": 22
+    },
+    {
+      "year": 2020,
+      "month": 10,
+      "asset": "GOOGL",
+      "usable": false,
+      "reason": "Training calendar lacks sufficient contiguous sessions",
+      "train_end": "2020-09-30",
+      "future_days": 18
+    },
+    {
+      "year": 2020,
+      "month": 10,
+      "asset": "MSFT",
+      "usable": true,
+      "reason": "",
+      "train_end": "2020-09-30",
+      "future_days": 22
+    },
+    {
+      "year": 2020,
+      "month": 10,
+      "asset": "META",
+      "usable": true,
+      "reason": "",
+      "train_end": "2020-09-30",
+      "future_days": 22
+    },
+    {
+      "year": 2020,
+      "month": 11,
+      "asset": "NVDA",
+      "usable": true,
+      "reason": "",
+      "train_end": "2020-10-30",
+      "future_days": 19
+    },
+    {
+      "year": 2020,
+      "month": 11,
+      "asset": "AMZN",
+      "usable": true,
+      "reason": "",
+      "train_end": "2020-10-30",
+      "future_days": 19
+    },
+    {
+      "year": 2020,
+      "month": 11,
+      "asset": "GOOGL",
+      "usable": false,
+      "reason": "Fewer than12 available trading days in the target month",
+      "train_end": "2020-10-30",
+      "future_days": 6
+    },
+    {
+      "year": 2020,
+      "month": 11,
+      "asset": "MSFT",
+      "usable": true,
+      "reason": "",
+      "train_end": "2020-10-30",
+      "future_days": 19
+    },
+    {
+      "year": 2020,
+      "month": 11,
+      "asset": "META",
+      "usable": true,
+      "reason": "",
+      "train_end": "2020-10-30",
+      "future_days": 19
+    },
+    {
+      "year": 2020,
+      "month": 12,
+      "asset": "NVDA",
+      "usable": true,
+      "reason": "",
+      "train_end": "2020-11-30",
+      "future_days": 21
+    },
+    {
+      "year": 2020,
+      "month": 12,
+      "asset": "AMZN",
+      "usable": true,
+      "reason": "",
+      "train_end": "2020-11-30",
+      "future_days": 19
+    },
+    {
+      "year": 2020,
+      "month": 12,
+      "asset": "GOOGL",
+      "usable": false,
+      "reason": "Fewer than12 available trading days in the target month",
+      "train_end": "2020-11-13",
+      "future_days": 5
+    },
+    {
+      "year": 2020,
+      "month": 12,
+      "asset": "MSFT",
+      "usable": true,
+      "reason": "",
+      "train_end": "2020-11-30",
+      "future_days": 21
+    },
+    {
+      "year": 2020,
+      "month": 12,
+      "asset": "META",
+      "usable": true,
+      "reason": "",
+      "train_end": "2020-11-30",
+      "future_days": 21
+    }
+  ]
+}

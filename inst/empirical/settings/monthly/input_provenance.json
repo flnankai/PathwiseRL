@@ -1,0 +1,1153 @@
+{
+  "library": "corr_all",
+  "original_candidates": 272,
+  "candidates": 158,
+  "columns": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    8,
+    9,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    23,
+    24,
+    25,
+    26,
+    27,
+    28,
+    29,
+    30,
+    34,
+    35,
+    36,
+    41,
+    44,
+    45,
+    46,
+    47,
+    48,
+    49,
+    50,
+    51,
+    52,
+    53,
+    54,
+    55,
+    56,
+    57,
+    58,
+    65,
+    66,
+    67,
+    68,
+    69,
+    70,
+    71,
+    72,
+    73,
+    74,
+    76,
+    77,
+    78,
+    79,
+    80,
+    81,
+    82,
+    84,
+    85,
+    86,
+    87,
+    88,
+    89,
+    90,
+    91,
+    92,
+    93,
+    94,
+    95,
+    96,
+    98,
+    101,
+    102,
+    103,
+    104,
+    106,
+    107,
+    108,
+    110,
+    112,
+    113,
+    114,
+    115,
+    116,
+    117,
+    118,
+    119,
+    120,
+    123,
+    126,
+    135,
+    136,
+    140,
+    141,
+    143,
+    145,
+    146,
+    147,
+    148,
+    151,
+    155,
+    156,
+    158,
+    161,
+    162,
+    164,
+    168,
+    169,
+    170,
+    174,
+    176,
+    183,
+    184,
+    185,
+    190,
+    191,
+    192,
+    193,
+    194,
+    196,
+    197,
+    202,
+    205,
+    208,
+    209,
+    211,
+    217,
+    219,
+    220,
+    224,
+    227,
+    234,
+    235,
+    241,
+    245,
+    248,
+    250,
+    251,
+    252,
+    253,
+    254,
+    255,
+    257,
+    258,
+    259,
+    260,
+    261,
+    262,
+    263,
+    264,
+    265
+  ],
+  "names": [
+    "cz__abnormalaccruals",
+    "cz__adexp",
+    "cz__ageipo",
+    "cz__announcementreturn",
+    "cz__aop",
+    "cz__betatailrisk",
+    "cz__betavix",
+    "cz__bpebm",
+    "cz__brandinvest",
+    "cz__cheq",
+    "cz__chinvia",
+    "cz__chnwc",
+    "cz__compequiss",
+    "cz__compositedebtissuance",
+    "cz__convdebt",
+    "cz__customermomentum",
+    "cz__debtissuance",
+    "cz__earningsconsistency",
+    "cz__earningsstreak",
+    "cz__earnsupbig",
+    "cz__exchswitch",
+    "cz__firmage",
+    "cz__firmagemom",
+    "cz__fr",
+    "cz__frontier",
+    "cz__gradexp",
+    "cz__grsaletogroverhead",
+    "cz__herf",
+    "cz__indipo",
+    "cz__indmom",
+    "cz__indretbig",
+    "cz__meanrankrevgrowth",
+    "cz__mrreversal",
+    "cz__ms",
+    "cz__orderbacklog",
+    "cz__orderbacklogchg",
+    "cz__orgcap",
+    "cz__rdability",
+    "cz__rdipo",
+    "cz__rds",
+    "cz__realestate",
+    "cz__rio_mb",
+    "cz__rio_turnover",
+    "cz__rio_volatility",
+    "cz__sfe",
+    "cz__shareiss5y",
+    "cz__shortinterest",
+    "ff__cma",
+    "ff__hml",
+    "ff__mkt",
+    "ff__rmw",
+    "ff__smb",
+    "ff__umd",
+    "ind48__10_clths",
+    "ind48__11_hlth",
+    "ind48__12_medeq",
+    "ind48__13_drugs",
+    "ind48__15_rubbr",
+    "ind48__16_txtls",
+    "ind48__17_bldmt",
+    "ind48__18_cnstr",
+    "ind48__19_steel",
+    "ind48__1_agric",
+    "ind48__20_fabpr",
+    "ind48__22_elceq",
+    "ind48__23_autos",
+    "ind48__24_aero",
+    "ind48__25_ships",
+    "ind48__26_guns",
+    "ind48__27_gold",
+    "ind48__28_mines",
+    "ind48__29_coal",
+    "ind48__2_food",
+    "ind48__30_oil",
+    "ind48__31_util",
+    "ind48__32_telcm",
+    "ind48__33_persv",
+    "ind48__35_comps",
+    "ind48__38_paper",
+    "ind48__39_boxes",
+    "ind48__3_soda",
+    "ind48__40_trans",
+    "ind48__42_rtail",
+    "ind48__43_meals",
+    "ind48__44_banks",
+    "ind48__46_rlest",
+    "ind48__48_other",
+    "ind48__4_beer",
+    "ind48__5_smoke",
+    "ind48__6_toys",
+    "ind48__7_fun",
+    "ind48__8_books",
+    "ind48__9_hshld",
+    "jkp__age",
+    "jkp__aliq_at",
+    "jkp__at_be",
+    "jkp__at_turnover",
+    "jkp__capex_abn",
+    "jkp__capx_gr1",
+    "jkp__chcsho_12m",
+    "jkp__coa_gr1a",
+    "jkp__cop_at",
+    "jkp__corr_1260d",
+    "jkp__coskew_21d",
+    "jkp__cowc_gr1a",
+    "jkp__dbnetis_at",
+    "jkp__dgp_dsale",
+    "jkp__dsale_dinv",
+    "jkp__dsale_drec",
+    "jkp__earnings_variability",
+    "jkp__ebitda_mev",
+    "jkp__emp_gr1",
+    "jkp__eqnetis_at",
+    "jkp__f_score",
+    "jkp__fcf_me",
+    "jkp__fnl_gr1a",
+    "jkp__inv_gr1",
+    "jkp__iskew_capm_21d",
+    "jkp__kz_index",
+    "jkp__lnoa_gr1a",
+    "jkp__lti_gr1a",
+    "jkp__ncol_gr1a",
+    "jkp__netdebt_me",
+    "jkp__netis_at",
+    "jkp__nfna_gr1a",
+    "jkp__ni_ar1",
+    "jkp__ni_inc8q",
+    "jkp__ni_ivol",
+    "jkp__niq_be_chg1",
+    "jkp__noa_at",
+    "jkp__oaccruals_at",
+    "jkp__oaccruals_ni",
+    "jkp__ocf_at_chg1",
+    "jkp__ope_bel1",
+    "jkp__pi_nix",
+    "jkp__ppeinv_gr1a",
+    "jkp__qmj_growth",
+    "jkp__rd5_at",
+    "jkp__ret_1_0",
+    "jkp__ret_3_1",
+    "jkp__rmax5_rvol_21d",
+    "jkp__sale_emp_gr1",
+    "jkp__sale_me",
+    "jkp__saleq_su",
+    "jkp__seas_11_15an",
+    "jkp__seas_11_15na",
+    "jkp__seas_16_20an",
+    "jkp__seas_16_20na",
+    "jkp__seas_1_1an",
+    "jkp__seas_2_5an",
+    "jkp__seas_2_5na",
+    "jkp__seas_6_10an",
+    "jkp__seas_6_10na",
+    "jkp__sti_gr1a",
+    "jkp__taccruals_at",
+    "jkp__taccruals_ni",
+    "jkp__tangibility",
+    "jkp__tax_gr1a"
+  ],
+  "source_counts": {
+    "ff": 6,
+    "cz": 47,
+    "jkp": 65,
+    "ind48": 40
+  },
+  "removed": [
+    {
+      "column": 7,
+      "name": "cz__bmdec",
+      "representative_column": 66,
+      "representative": "ff__hml",
+      "high_correlation_block_fraction": 1.0
+    },
+    {
+      "column": 10,
+      "name": "cz__cashprod",
+      "representative_column": 66,
+      "representative": "ff__hml",
+      "high_correlation_block_fraction": 0.9354838709677419
+    },
+    {
+      "column": 22,
+      "name": "cz__entmult",
+      "representative_column": 14,
+      "representative": "cz__compequiss",
+      "high_correlation_block_fraction": 0.5483870967741935
+    },
+    {
+      "column": 31,
+      "name": "cz__herfasset",
+      "representative_column": 30,
+      "representative": "cz__herf",
+      "high_correlation_block_fraction": 0.8548387096774194
+    },
+    {
+      "column": 32,
+      "name": "cz__herfbe",
+      "representative_column": 30,
+      "representative": "cz__herf",
+      "high_correlation_block_fraction": 0.7419354838709677
+    },
+    {
+      "column": 33,
+      "name": "cz__idiorisk",
+      "representative_column": 70,
+      "representative": "ff__umd",
+      "high_correlation_block_fraction": 0.5806451612903226
+    },
+    {
+      "column": 37,
+      "name": "cz__intanbm",
+      "representative_column": 14,
+      "representative": "cz__compequiss",
+      "high_correlation_block_fraction": 0.6612903225806451
+    },
+    {
+      "column": 38,
+      "name": "cz__intancfp",
+      "representative_column": 14,
+      "representative": "cz__compequiss",
+      "high_correlation_block_fraction": 0.8064516129032258
+    },
+    {
+      "column": 39,
+      "name": "cz__intanep",
+      "representative_column": 14,
+      "representative": "cz__compequiss",
+      "high_correlation_block_fraction": 0.7419354838709677
+    },
+    {
+      "column": 40,
+      "name": "cz__intansp",
+      "representative_column": 70,
+      "representative": "ff__umd",
+      "high_correlation_block_fraction": 0.532258064516129
+    },
+    {
+      "column": 42,
+      "name": "cz__mom12m",
+      "representative_column": 70,
+      "representative": "ff__umd",
+      "high_correlation_block_fraction": 1.0
+    },
+    {
+      "column": 43,
+      "name": "cz__momvol",
+      "representative_column": 70,
+      "representative": "ff__umd",
+      "high_correlation_block_fraction": 0.5161290322580645
+    },
+    {
+      "column": 59,
+      "name": "cz__varcf",
+      "representative_column": 70,
+      "representative": "ff__umd",
+      "high_correlation_block_fraction": 0.5
+    },
+    {
+      "column": 60,
+      "name": "cz__volmkt",
+      "representative_column": 70,
+      "representative": "ff__umd",
+      "high_correlation_block_fraction": 0.6290322580645161
+    },
+    {
+      "column": 61,
+      "name": "cz__volumetrend",
+      "representative_column": 57,
+      "representative": "cz__shareiss5y",
+      "high_correlation_block_fraction": 0.532258064516129
+    },
+    {
+      "column": 62,
+      "name": "cz__xfin",
+      "representative_column": 58,
+      "representative": "cz__shortinterest",
+      "high_correlation_block_fraction": 0.5
+    },
+    {
+      "column": 63,
+      "name": "cz__zerotradealt1",
+      "representative_column": 70,
+      "representative": "ff__umd",
+      "high_correlation_block_fraction": 0.5161290322580645
+    },
+    {
+      "column": 64,
+      "name": "cz__zerotradealt12",
+      "representative_column": 5,
+      "representative": "cz__betatailrisk",
+      "high_correlation_block_fraction": 0.8064516129032258
+    },
+    {
+      "column": 75,
+      "name": "ind48__14_chems",
+      "representative_column": 67,
+      "representative": "ff__mkt",
+      "high_correlation_block_fraction": 0.6290322580645161
+    },
+    {
+      "column": 83,
+      "name": "ind48__21_mach",
+      "representative_column": 67,
+      "representative": "ff__mkt",
+      "high_correlation_block_fraction": 0.7096774193548387
+    },
+    {
+      "column": 97,
+      "name": "ind48__34_bussv",
+      "representative_column": 67,
+      "representative": "ff__mkt",
+      "high_correlation_block_fraction": 0.9354838709677419
+    },
+    {
+      "column": 99,
+      "name": "ind48__36_chips",
+      "representative_column": 67,
+      "representative": "ff__mkt",
+      "high_correlation_block_fraction": 0.7258064516129032
+    },
+    {
+      "column": 100,
+      "name": "ind48__37_labeq",
+      "representative_column": 67,
+      "representative": "ff__mkt",
+      "high_correlation_block_fraction": 0.6451612903225806
+    },
+    {
+      "column": 105,
+      "name": "ind48__41_whlsl",
+      "representative_column": 67,
+      "representative": "ff__mkt",
+      "high_correlation_block_fraction": 0.9516129032258065
+    },
+    {
+      "column": 109,
+      "name": "ind48__45_insur",
+      "representative_column": 67,
+      "representative": "ff__mkt",
+      "high_correlation_block_fraction": 0.5483870967741935
+    },
+    {
+      "column": 111,
+      "name": "ind48__47_fin",
+      "representative_column": 67,
+      "representative": "ff__mkt",
+      "high_correlation_block_fraction": 0.6290322580645161
+    },
+    {
+      "column": 121,
+      "name": "jkp__aliq_mat",
+      "representative_column": 66,
+      "representative": "ff__hml",
+      "high_correlation_block_fraction": 0.8225806451612904
+    },
+    {
+      "column": 122,
+      "name": "jkp__ami_126d",
+      "representative_column": 69,
+      "representative": "ff__smb",
+      "high_correlation_block_fraction": 1.0
+    },
+    {
+      "column": 124,
+      "name": "jkp__at_gr1",
+      "representative_column": 65,
+      "representative": "ff__cma",
+      "high_correlation_block_fraction": 0.5645161290322581
+    },
+    {
+      "column": 125,
+      "name": "jkp__at_me",
+      "representative_column": 66,
+      "representative": "ff__hml",
+      "high_correlation_block_fraction": 0.9032258064516129
+    },
+    {
+      "column": 127,
+      "name": "jkp__be_gr1a",
+      "representative_column": 11,
+      "representative": "cz__cheq",
+      "high_correlation_block_fraction": 0.5161290322580645
+    },
+    {
+      "column": 128,
+      "name": "jkp__be_me",
+      "representative_column": 66,
+      "representative": "ff__hml",
+      "high_correlation_block_fraction": 0.9838709677419355
+    },
+    {
+      "column": 129,
+      "name": "jkp__beta_60m",
+      "representative_column": 70,
+      "representative": "ff__umd",
+      "high_correlation_block_fraction": 0.6774193548387096
+    },
+    {
+      "column": 130,
+      "name": "jkp__beta_dimson_21d",
+      "representative_column": 5,
+      "representative": "cz__betatailrisk",
+      "high_correlation_block_fraction": 0.7258064516129032
+    },
+    {
+      "column": 131,
+      "name": "jkp__betabab_1260d",
+      "representative_column": 70,
+      "representative": "ff__umd",
+      "high_correlation_block_fraction": 0.6935483870967742
+    },
+    {
+      "column": 132,
+      "name": "jkp__betadown_252d",
+      "representative_column": 5,
+      "representative": "cz__betatailrisk",
+      "high_correlation_block_fraction": 1.0
+    },
+    {
+      "column": 133,
+      "name": "jkp__bev_mev",
+      "representative_column": 66,
+      "representative": "ff__hml",
+      "high_correlation_block_fraction": 0.9032258064516129
+    },
+    {
+      "column": 134,
+      "name": "jkp__bidaskhl_21d",
+      "representative_column": 70,
+      "representative": "ff__umd",
+      "high_correlation_block_fraction": 0.5161290322580645
+    },
+    {
+      "column": 137,
+      "name": "jkp__capx_gr2",
+      "representative_column": 136,
+      "representative": "jkp__capx_gr1",
+      "high_correlation_block_fraction": 0.8709677419354839
+    },
+    {
+      "column": 138,
+      "name": "jkp__capx_gr3",
+      "representative_column": 136,
+      "representative": "jkp__capx_gr1",
+      "high_correlation_block_fraction": 0.7258064516129032
+    },
+    {
+      "column": 139,
+      "name": "jkp__cash_at",
+      "representative_column": 120,
+      "representative": "jkp__aliq_at",
+      "high_correlation_block_fraction": 0.6612903225806451
+    },
+    {
+      "column": 142,
+      "name": "jkp__col_gr1a",
+      "representative_column": 141,
+      "representative": "jkp__coa_gr1a",
+      "high_correlation_block_fraction": 0.9516129032258065
+    },
+    {
+      "column": 144,
+      "name": "jkp__cop_atl1",
+      "representative_column": 66,
+      "representative": "ff__hml",
+      "high_correlation_block_fraction": 0.7580645161290323
+    },
+    {
+      "column": 149,
+      "name": "jkp__debt_gr3",
+      "representative_column": 15,
+      "representative": "cz__compositedebtissuance",
+      "high_correlation_block_fraction": 0.9354838709677419
+    },
+    {
+      "column": 150,
+      "name": "jkp__debt_me",
+      "representative_column": 66,
+      "representative": "ff__hml",
+      "high_correlation_block_fraction": 0.8064516129032258
+    },
+    {
+      "column": 152,
+      "name": "jkp__div12m_me",
+      "representative_column": 18,
+      "representative": "cz__debtissuance",
+      "high_correlation_block_fraction": 0.5
+    },
+    {
+      "column": 153,
+      "name": "jkp__dolvol_126d",
+      "representative_column": 69,
+      "representative": "ff__smb",
+      "high_correlation_block_fraction": 1.0
+    },
+    {
+      "column": 154,
+      "name": "jkp__dolvol_var_126d",
+      "representative_column": 69,
+      "representative": "ff__smb",
+      "high_correlation_block_fraction": 0.967741935483871
+    },
+    {
+      "column": 157,
+      "name": "jkp__dsale_dsga",
+      "representative_column": 29,
+      "representative": "cz__grsaletogroverhead",
+      "high_correlation_block_fraction": 0.5161290322580645
+    },
+    {
+      "column": 159,
+      "name": "jkp__ebit_bev",
+      "representative_column": 44,
+      "representative": "cz__mrreversal",
+      "high_correlation_block_fraction": 0.5483870967741935
+    },
+    {
+      "column": 160,
+      "name": "jkp__ebit_sale",
+      "representative_column": 93,
+      "representative": "ind48__30_oil",
+      "high_correlation_block_fraction": 0.5161290322580645
+    },
+    {
+      "column": 163,
+      "name": "jkp__eq_dur",
+      "representative_column": 66,
+      "representative": "ff__hml",
+      "high_correlation_block_fraction": 0.8225806451612904
+    },
+    {
+      "column": 165,
+      "name": "jkp__eqnpo_12m",
+      "representative_column": 119,
+      "representative": "jkp__age",
+      "high_correlation_block_fraction": 0.6290322580645161
+    },
+    {
+      "column": 166,
+      "name": "jkp__eqnpo_me",
+      "representative_column": 140,
+      "representative": "jkp__chcsho_12m",
+      "high_correlation_block_fraction": 0.7741935483870968
+    },
+    {
+      "column": 167,
+      "name": "jkp__eqpo_me",
+      "representative_column": 140,
+      "representative": "jkp__chcsho_12m",
+      "high_correlation_block_fraction": 0.8870967741935484
+    },
+    {
+      "column": 171,
+      "name": "jkp__gp_at",
+      "representative_column": 66,
+      "representative": "ff__hml",
+      "high_correlation_block_fraction": 0.6451612903225806
+    },
+    {
+      "column": 172,
+      "name": "jkp__gp_atl1",
+      "representative_column": 66,
+      "representative": "ff__hml",
+      "high_correlation_block_fraction": 0.7419354838709677
+    },
+    {
+      "column": 173,
+      "name": "jkp__intrinsic_value",
+      "representative_column": 69,
+      "representative": "ff__smb",
+      "high_correlation_block_fraction": 1.0
+    },
+    {
+      "column": 175,
+      "name": "jkp__inv_gr1a",
+      "representative_column": 174,
+      "representative": "jkp__inv_gr1",
+      "high_correlation_block_fraction": 0.967741935483871
+    },
+    {
+      "column": 177,
+      "name": "jkp__iskew_ff3_21d",
+      "representative_column": 176,
+      "representative": "jkp__iskew_capm_21d",
+      "high_correlation_block_fraction": 0.6774193548387096
+    },
+    {
+      "column": 178,
+      "name": "jkp__iskew_hxz4_21d",
+      "representative_column": 176,
+      "representative": "jkp__iskew_capm_21d",
+      "high_correlation_block_fraction": 0.5483870967741935
+    },
+    {
+      "column": 179,
+      "name": "jkp__ivol_capm_21d",
+      "representative_column": 70,
+      "representative": "ff__umd",
+      "high_correlation_block_fraction": 0.5806451612903226
+    },
+    {
+      "column": 180,
+      "name": "jkp__ivol_capm_252d",
+      "representative_column": 58,
+      "representative": "cz__shortinterest",
+      "high_correlation_block_fraction": 1.0
+    },
+    {
+      "column": 181,
+      "name": "jkp__ivol_ff3_21d",
+      "representative_column": 70,
+      "representative": "ff__umd",
+      "high_correlation_block_fraction": 0.5645161290322581
+    },
+    {
+      "column": 182,
+      "name": "jkp__ivol_hxz4_21d",
+      "representative_column": 70,
+      "representative": "ff__umd",
+      "high_correlation_block_fraction": 0.5161290322580645
+    },
+    {
+      "column": 186,
+      "name": "jkp__market_equity",
+      "representative_column": 69,
+      "representative": "ff__smb",
+      "high_correlation_block_fraction": 1.0
+    },
+    {
+      "column": 187,
+      "name": "jkp__mispricing_mgmt",
+      "representative_column": 140,
+      "representative": "jkp__chcsho_12m",
+      "high_correlation_block_fraction": 0.7258064516129032
+    },
+    {
+      "column": 188,
+      "name": "jkp__mispricing_perf",
+      "representative_column": 70,
+      "representative": "ff__umd",
+      "high_correlation_block_fraction": 0.6290322580645161
+    },
+    {
+      "column": 189,
+      "name": "jkp__ncoa_gr1a",
+      "representative_column": 184,
+      "representative": "jkp__lnoa_gr1a",
+      "high_correlation_block_fraction": 1.0
+    },
+    {
+      "column": 195,
+      "name": "jkp__ni_be",
+      "representative_column": 93,
+      "representative": "ind48__30_oil",
+      "high_correlation_block_fraction": 0.5645161290322581
+    },
+    {
+      "column": 198,
+      "name": "jkp__ni_me",
+      "representative_column": 169,
+      "representative": "jkp__fcf_me",
+      "high_correlation_block_fraction": 0.9032258064516129
+    },
+    {
+      "column": 199,
+      "name": "jkp__niq_at",
+      "representative_column": 5,
+      "representative": "cz__betatailrisk",
+      "high_correlation_block_fraction": 0.532258064516129
+    },
+    {
+      "column": 200,
+      "name": "jkp__niq_at_chg1",
+      "representative_column": 168,
+      "representative": "jkp__f_score",
+      "high_correlation_block_fraction": 0.6129032258064516
+    },
+    {
+      "column": 201,
+      "name": "jkp__niq_be",
+      "representative_column": 93,
+      "representative": "ind48__30_oil",
+      "high_correlation_block_fraction": 0.6290322580645161
+    },
+    {
+      "column": 203,
+      "name": "jkp__niq_su",
+      "representative_column": 202,
+      "representative": "jkp__niq_be_chg1",
+      "high_correlation_block_fraction": 0.5806451612903226
+    },
+    {
+      "column": 204,
+      "name": "jkp__nncoa_gr1a",
+      "representative_column": 184,
+      "representative": "jkp__lnoa_gr1a",
+      "high_correlation_block_fraction": 1.0
+    },
+    {
+      "column": 206,
+      "name": "jkp__noa_gr1a",
+      "representative_column": 184,
+      "representative": "jkp__lnoa_gr1a",
+      "high_correlation_block_fraction": 0.9193548387096774
+    },
+    {
+      "column": 207,
+      "name": "jkp__o_score",
+      "representative_column": 58,
+      "representative": "cz__shortinterest",
+      "high_correlation_block_fraction": 0.9516129032258065
+    },
+    {
+      "column": 210,
+      "name": "jkp__ocf_at",
+      "representative_column": 108,
+      "representative": "ind48__44_banks",
+      "high_correlation_block_fraction": 0.5161290322580645
+    },
+    {
+      "column": 212,
+      "name": "jkp__ocf_me",
+      "representative_column": 161,
+      "representative": "jkp__ebitda_mev",
+      "high_correlation_block_fraction": 0.8225806451612904
+    },
+    {
+      "column": 213,
+      "name": "jkp__ocfq_saleq_std",
+      "representative_column": 5,
+      "representative": "cz__betatailrisk",
+      "high_correlation_block_fraction": 0.5967741935483871
+    },
+    {
+      "column": 214,
+      "name": "jkp__op_at",
+      "representative_column": 66,
+      "representative": "ff__hml",
+      "high_correlation_block_fraction": 0.6774193548387096
+    },
+    {
+      "column": 215,
+      "name": "jkp__op_atl1",
+      "representative_column": 66,
+      "representative": "ff__hml",
+      "high_correlation_block_fraction": 0.7419354838709677
+    },
+    {
+      "column": 216,
+      "name": "jkp__ope_be",
+      "representative_column": 164,
+      "representative": "jkp__eqnetis_at",
+      "high_correlation_block_fraction": 0.5967741935483871
+    },
+    {
+      "column": 218,
+      "name": "jkp__opex_at",
+      "representative_column": 126,
+      "representative": "jkp__at_turnover",
+      "high_correlation_block_fraction": 1.0
+    },
+    {
+      "column": 221,
+      "name": "jkp__prc",
+      "representative_column": 70,
+      "representative": "ff__umd",
+      "high_correlation_block_fraction": 0.6451612903225806
+    },
+    {
+      "column": 222,
+      "name": "jkp__prc_highprc_252d",
+      "representative_column": 70,
+      "representative": "ff__umd",
+      "high_correlation_block_fraction": 0.8225806451612904
+    },
+    {
+      "column": 223,
+      "name": "jkp__qmj",
+      "representative_column": 14,
+      "representative": "cz__compequiss",
+      "high_correlation_block_fraction": 0.5967741935483871
+    },
+    {
+      "column": 225,
+      "name": "jkp__qmj_prof",
+      "representative_column": 14,
+      "representative": "cz__compequiss",
+      "high_correlation_block_fraction": 0.6774193548387096
+    },
+    {
+      "column": 226,
+      "name": "jkp__qmj_safety",
+      "representative_column": 70,
+      "representative": "ff__umd",
+      "high_correlation_block_fraction": 0.5967741935483871
+    },
+    {
+      "column": 228,
+      "name": "jkp__rd_me",
+      "representative_column": 227,
+      "representative": "jkp__rd5_at",
+      "high_correlation_block_fraction": 1.0
+    },
+    {
+      "column": 229,
+      "name": "jkp__rd_sale",
+      "representative_column": 227,
+      "representative": "jkp__rd5_at",
+      "high_correlation_block_fraction": 1.0
+    },
+    {
+      "column": 230,
+      "name": "jkp__resff3_12_1",
+      "representative_column": 70,
+      "representative": "ff__umd",
+      "high_correlation_block_fraction": 0.5967741935483871
+    },
+    {
+      "column": 231,
+      "name": "jkp__resff3_6_1",
+      "representative_column": 5,
+      "representative": "cz__betatailrisk",
+      "high_correlation_block_fraction": 0.532258064516129
+    },
+    {
+      "column": 232,
+      "name": "jkp__ret_12_1",
+      "representative_column": 70,
+      "representative": "ff__umd",
+      "high_correlation_block_fraction": 1.0
+    },
+    {
+      "column": 233,
+      "name": "jkp__ret_12_7",
+      "representative_column": 70,
+      "representative": "ff__umd",
+      "high_correlation_block_fraction": 0.6129032258064516
+    },
+    {
+      "column": 236,
+      "name": "jkp__ret_60_12",
+      "representative_column": 14,
+      "representative": "cz__compequiss",
+      "high_correlation_block_fraction": 0.5483870967741935
+    },
+    {
+      "column": 237,
+      "name": "jkp__ret_6_1",
+      "representative_column": 35,
+      "representative": "cz__indmom",
+      "high_correlation_block_fraction": 0.8064516129032258
+    },
+    {
+      "column": 238,
+      "name": "jkp__ret_9_1",
+      "representative_column": 70,
+      "representative": "ff__umd",
+      "high_correlation_block_fraction": 0.7741935483870968
+    },
+    {
+      "column": 239,
+      "name": "jkp__rmax1_21d",
+      "representative_column": 70,
+      "representative": "ff__umd",
+      "high_correlation_block_fraction": 0.6129032258064516
+    },
+    {
+      "column": 240,
+      "name": "jkp__rmax5_21d",
+      "representative_column": 70,
+      "representative": "ff__umd",
+      "high_correlation_block_fraction": 0.6290322580645161
+    },
+    {
+      "column": 242,
+      "name": "jkp__rskew_21d",
+      "representative_column": 176,
+      "representative": "jkp__iskew_capm_21d",
+      "high_correlation_block_fraction": 0.5806451612903226
+    },
+    {
+      "column": 243,
+      "name": "jkp__rvol_21d",
+      "representative_column": 70,
+      "representative": "ff__umd",
+      "high_correlation_block_fraction": 0.5483870967741935
+    },
+    {
+      "column": 244,
+      "name": "jkp__sale_bev",
+      "representative_column": 126,
+      "representative": "jkp__at_turnover",
+      "high_correlation_block_fraction": 1.0
+    },
+    {
+      "column": 246,
+      "name": "jkp__sale_gr1",
+      "representative_column": 141,
+      "representative": "jkp__coa_gr1a",
+      "high_correlation_block_fraction": 0.9516129032258065
+    },
+    {
+      "column": 247,
+      "name": "jkp__sale_gr3",
+      "representative_column": 41,
+      "representative": "cz__meanrankrevgrowth",
+      "high_correlation_block_fraction": 0.7903225806451613
+    },
+    {
+      "column": 249,
+      "name": "jkp__saleq_gr1",
+      "representative_column": 141,
+      "representative": "jkp__coa_gr1a",
+      "high_correlation_block_fraction": 0.8709677419354839
+    },
+    {
+      "column": 256,
+      "name": "jkp__seas_1_1na",
+      "representative_column": 70,
+      "representative": "ff__umd",
+      "high_correlation_block_fraction": 0.7903225806451613
+    },
+    {
+      "column": 266,
+      "name": "jkp__turnover_126d",
+      "representative_column": 70,
+      "representative": "ff__umd",
+      "high_correlation_block_fraction": 0.532258064516129
+    },
+    {
+      "column": 267,
+      "name": "jkp__turnover_var_126d",
+      "representative_column": 69,
+      "representative": "ff__smb",
+      "high_correlation_block_fraction": 0.5
+    },
+    {
+      "column": 268,
+      "name": "jkp__z_score",
+      "representative_column": 66,
+      "representative": "ff__hml",
+      "high_correlation_block_fraction": 0.6129032258064516
+    },
+    {
+      "column": 269,
+      "name": "jkp__zero_trades_126d",
+      "representative_column": 70,
+      "representative": "ff__umd",
+      "high_correlation_block_fraction": 0.532258064516129
+    },
+    {
+      "column": 270,
+      "name": "jkp__zero_trades_21d",
+      "representative_column": 70,
+      "representative": "ff__umd",
+      "high_correlation_block_fraction": 0.5806451612903226
+    },
+    {
+      "column": 271,
+      "name": "jkp__zero_trades_252d",
+      "representative_column": 70,
+      "representative": "ff__umd",
+      "high_correlation_block_fraction": 0.532258064516129
+    }
+  ],
+  "cutoff": 0.75,
+  "frequency_cutoff": 0.5,
+  "absolute_correlation": true,
+  "representative_order": "all FF6 first, then fixed factor names alphabetically; FF6 always retained",
+  "source": "2016 factor returns only; no target stock returns used in constructing this list",
+  "first_factor_date": "2016-01-04",
+  "last_used_factor_date": "2016-12-27",
+  "correlation_blocks": 62,
+  "days_per_block": 4,
+  "correlation_sampling_minutes": 2,
+  "excluded_categories": [],
+  "protected_categories": [
+    "ff"
+  ],
+  "preprocessing_credit": "common library construction, never credited as ARL-selected dimension reduction",
+  "source_hashes": {
+    "empirical4\\algorithm\\design.py": "4d0b97ceceec5d3f32cc179c5e9f493090c3ed7877c95c5fe76f39fe37ee699d",
+    "empirical6\\algorithm\\data_inputs.py": "51a17f724424101ba47bf608f6df0c29600fb270135326d5c255a7ad4fa2f405",
+    "empirical6\\algorithm\\aggregation.py": "a75c2c22aa28913f6e3fd36a07aa399b926ee5231d9486d484610d50afbdd262",
+    "empirical6\\algorithm\\earnings_search.py": "839c4c255785625cb7bf3108e52e9570f243d3ced7636e76606ca685791fd326",
+    "empirical7\\algorithm\\budget_event_recover.py": "a344c8135ba71a79aa3b07f50cc36c55e1a8c8d7f18130b40bccd917412b8830"
+  }
+}

@@ -1,0 +1,7 @@
+comparison,cap,confirmed_reference,joint_omissions,joint_stock_months,assets,risk_bp_median,one_step_ARL_retained,refined_ARL_retained
+one-step,40,54,18,14,3,2.374167876479965,18,18
+one-step,60,54,2,2,1,1.4175237585436467,2,2
+one-step,80,54,0,0,0,,0,0
+refined,40,54,23,19,3,2.6128879141373824,23,23
+refined,60,54,10,10,3,1.4175237585436467,10,10
+refined,80,54,7,7,3,1.2805315560969963,7,7

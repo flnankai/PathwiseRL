@@ -1,0 +1,17 @@
+item,label,title,file
+Table 1,tab:mc_full_period,Full-period signals,TABLE_1_STRONG.csv
+Table 2,tab:mc_transient,Transient signals,TABLE_2_PULSE.csv
+Table 3,tab:emp-monthly,Monthly return tracking and model size,table1_monthly.csv
+Figure 1,fig:emp-monthly-prediction,Monthly return tracking and actual model size,FIGURE_1_MONTHLY_PREDICTION.pdf
+Table 4,tab:emp-local-coverage,Retention of confirmed local exposures and model size,table2_local_coverage.csv
+Table 5,tab:emp-local-risk,Jointly omitted exposures and risk,table3_local_risk.csv
+Figure 2,fig:emp-nvda-local,Banking exposure of NVDA in November 2018,FIGURE_3_NVDA_LOCAL_EVIDENCE.pdf
+Table H.1,tab:H-inference,Inference for integrated loadings,TABLE_A1_INFERENCE.csv
+Figure H.1,fig:H-studentized,Studentized integrated-loading errors,FIGURE_H1_INFERENCE_DISTRIBUTIONS.pdf
+Figure H.2,fig:H-qq,Normal Q-Q plots of integrated-loading errors,FIGURE_H2_INFERENCE_QQ.pdf
+Table H.2,tab:H-null,False inclusion with a null target,TABLE_A2_NULL.csv
+Table I.1,tab:emp-monthly-complete,Monthly tracking with eight estimators,tableI_monthly_complete.csv
+Figure I.1,fig:emp-monthly-complete,Monthly tracking with eight estimators,FIGURE_I_MONTHLY_COMPLETE.pdf
+Figure I.2,fig:emp-monthly-beta,Monthly factor exposures estimated by refined ARL,FIGURE_2_MONTHLY_BETA_PATHS.pdf
+Table J.1,tab:J-mc-tuning,Frozen Monte Carlo comparator parameters,mc_tuning.csv
+Table J.2,tab:J-monthly-rules,Monthly starting rules for refined ARL and RL,monthly_rules.csv

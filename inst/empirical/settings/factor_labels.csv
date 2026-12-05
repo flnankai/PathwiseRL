@@ -1,0 +1,11 @@
+factor,name,category,classification_column,original_description
+cz__aop,Analyst optimism,Other,CZ Classification,Analyst Optimism
+cz__bpebm,Book-to-market leverage component,Leverage,CZ Classification,Leverage component of BM
+cz__herf,Industry concentration (sales),Other,CZ Classification,Industry concentration (sales)
+jkp__age,Firm age,Leverage,JKP Classification,Firm age
+jkp__dgp_dsale,Gross-margin change minus sales change,Quality,JKP Classification,Change gross margin minus change sales
+jkp__dsale_dinv,Sales change minus inventory change,Profit Growth,JKP Classification,Change sales minus change Inventory
+jkp__fnl_gr1a,Change in financial liabilities,Debt Issuance,JKP Classification,Change in financial liabilities
+jkp__netis_at,Net total issuance,Low Risk,JKP Classification,Net total issuance
+jkp__nfna_gr1a,Change in net financial assets,Debt Issuance,JKP Classification,Change in net financial assets
+ind48__44_banks,Banking,Industry,48 industry portfolios,Banking

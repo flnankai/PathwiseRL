@@ -1,0 +1,7 @@
+bibentry(
+  bibtype = "Unpublished",
+  title = "One-Step Pathwise Realized LASSO: High-Dimensional Beta Estimation with High-Frequency Data",
+  author = c(person("Yuwei", "Zhang"), person("Huifang", "Ma"), person("Long", "Feng")),
+  year = "2026",
+  note = "Manuscript"
+)

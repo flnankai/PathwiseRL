@@ -1,0 +1,11 @@
+asset,rank,factor,description,mean_absolute_coefficient,stock_months,models
+AMZN,1,jkp__netis_at,Net total issuance,0.26681275870729765,36,288
+AMZN,2,cz__aop,Analyst Optimism,0.22405513303438968,36,288
+GOOGL,1,jkp__dgp_dsale,Change gross margin minus change sales,0.50828237279515476,8,64
+GOOGL,2,jkp__nfna_gr1a,Change in net financial assets,0.40025798489814507,8,64
+META,1,jkp__age,Firm age,1.4015426570015534,36,288
+META,2,cz__bpebm,Leverage component of BM,0.97175874713818666,36,288
+MSFT,1,cz__bpebm,Leverage component of BM,0.29109212067565793,36,288
+MSFT,2,jkp__dsale_dinv,Change sales minus change Inventory,0.2888422345078524,36,288
+NVDA,1,jkp__fnl_gr1a,Change in financial liabilities,0.80336814300308435,36,288
+NVDA,2,cz__herf,Industry concentration (sales),0.80216087225640031,36,288

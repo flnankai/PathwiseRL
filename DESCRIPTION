@@ -1,0 +1,23 @@
+Package: PathwiseRL
+Type: Package
+Title: One-Step Pathwise Realized LASSO for High-Frequency Regression
+Version: 0.1.0
+Authors@R: c(person("Yuwei", "Zhang", role = "aut"),
+    person("Huifang", "Ma", role = "aut"),
+    person("Long", "Feng", email = "flnankai@nankai.edu.cn",
+           role = c("aut", "cre")))
+Description: Estimate time-varying factor loadings from synchronized
+    high-frequency return increments with the one-step pathwise realized
+    LASSO and its adaptive version. Provides blockwise coefficient paths,
+    integrated loadings and contrast inference, alongside the reported
+    results and replication workflows for the accompanying manuscript
+    by Zhang, Ma and Feng (2026).
+License: GPL-3
+Encoding: UTF-8
+Depends: R (>= 4.1.0)
+Imports: digest, graphics, grDevices, highs, jsonlite, parallel, Rcpp,
+    splines, stats, utils
+LinkingTo: Rcpp
+Suggests: arrow, nanoparquet
+URL: https://github.com/flnankai/PathwiseRL
+BugReports: https://github.com/flnankai/PathwiseRL/issues
